@@ -1,0 +1,22 @@
+# Backend dependencies. Versions marked (tested) were installed and exercised together on Python 3.12 in the build environment;
+# torch and sentence-transformers could NOT be installed/verified there (no access to Hugging Face) - they are version ranges.
+fastapi==0.165.0          # tested
+uvicorn[standard]==0.55.0 # tested
+pydantic==2.14.4          # tested
+pydantic-settings==2.16.3 # tested
+python-multipart==0.0.34  # tested
+python-dotenv==1.2.4      # tested
+numpy==2.5.4              # tested
+pandas==3.0.6             # tested
+scikit-learn==1.9.1       # tested
+joblib==1.6.0             # tested
+pypdf==6.17.0             # tested
+chromadb==1.5.9           # tested
+rank-bm25==0.2.2          # tested
+langchain-core==1.8.5     # tested
+langchain-text-splitters==1.2.0  # tested
+langgraph==1.2.25         # tested
+groq==1.7.0               # tested
+httpx==0.29.0             # tested
+torch>=2.5                # untested here; CPU build is the default PyPI wheel on Windows
+sentence-transformers>=3.3  # untested here; downloads all-MiniLM-L6-v2 from Hugging Face on first use

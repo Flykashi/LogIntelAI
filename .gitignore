@@ -1,0 +1,72 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Application logs
+logs/
+*.log
+!data/samples/*.log
+
+# Local database and vector storage
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+data/chroma/
+data/kb_store/
+storage/
+
+# Downloaded third-party datasets
+data/raw/loghub/
+data/labels/template_mapping.csv
+
+# Generated datasets
+data/processed/real_logs.csv
+data/processed/combined_logs.csv
+data/processed/independent_test_logs.csv
+data/processed/dataset_report.json
+data/processed/provisional/
+
+# Generated dataset splits
+data/processed/splits/*/
+!data/processed/splits/synthetic/
+
+# Model caches and experimental models
+models/cache/
+models/provisional_*/
+models/combined/
+.cache/
+*.safetensors
+*.ckpt
+
+# Temporary files and archives
+*.zip
+*.tmp
+*.bak
+build/
+dist/
+*.egg-info/

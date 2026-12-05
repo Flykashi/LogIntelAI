@@ -1,0 +1,778 @@
+[
+ {
+  "timestamp":"2026-11-20 02:05:00",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"hmm 42",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:00",
+  "source":"ModernCRM",
+  "service":"postgres-primary",
+  "message":"Out of memory: Kill process 2211 (postgres) score 912 or sacrifice child",
+  "trace_id":"",
+  "level":"CRITICAL"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:04",
+  "source":"ModernCRM",
+  "service":"postgres-primary",
+  "message":"Database connection refused: could not connect to postgres-primary:5432",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:10",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-52445",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:12",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-52445",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:15",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-52445",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:16",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/3471 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-52445",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:17",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-61750",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:19",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-61750",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:22",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-61750",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:23",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/1791 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-61750",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:24",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-19494",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:26",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-19494",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:29",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-19494",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:30",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/9779 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-19494",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:31",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-22337",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:33",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-22337",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:36",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-22337",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:37",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/6991 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-22337",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:38",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-86387",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:40",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-86387",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:43",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-86387",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:44",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/1950 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-86387",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:45",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection to postgres-primary timed out after 30000ms",
+  "trace_id":"tr-76510",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:47",
+  "source":"ModernCRM",
+  "service":"payment-service",
+  "message":"Connection pool exhausted: 50\/50 connections in use for postgres-primary",
+  "trace_id":"tr-76510",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:50",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Upstream payment-service responded with status code 503",
+  "trace_id":"tr-76510",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:10:51",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/api\/v2\/orders\/4517 HTTP\/1.1 status: 503 len: 0 time: 31.0021",
+  "trace_id":"tr-76510",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:11:00",
+  "source":"ModernCRM",
+  "service":"order-service",
+  "message":"Circuit breaker opened for payment-service after 12 consecutive failures",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 02:20:42",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User392 logged in from 10.0.8.147",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 02:31:12",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User107 logged in from 10.0.7.42",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 02:33:03",
+  "source":"ModernCRM",
+  "service":"notification-service",
+  "message":"Disk cleanup completed successfully.",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 02:49:35",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User289 logged in from 10.0.0.159",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 02:53:30",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 02:56:21",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/items\/54 HTTP\/1.1 status: 200 len: 1877 time: 0.010",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:13:34",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User293 logged in from 10.0.4.144",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:24:48",
+  "source":"ModernCRM",
+  "service":"notification-service",
+  "message":"Disk cleanup completed successfully.",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:26:39",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User253 logged in from 10.0.0.56",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:30:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 71% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:32:06",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/items\/585 HTTP\/1.1 status: 200 len: 3278 time: 0.057",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:33:16",
+  "source":"ModernCRM",
+  "service":"notification-service",
+  "message":"Disk cleanup completed successfully.",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:35:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 78% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:40:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 84% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:45:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 91% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:45:31",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/items\/438 HTTP\/1.1 status: 200 len: 5346 time: 0.069",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:50:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 95% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:55:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Memory usage 98% exceeds threshold on node-017",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 03:58:09",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User91 logged in from 10.0.2.60",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 03:59:00",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:01:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"JVM heap usage 99% with GC pause 4200ms in report-service",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 04:03:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"OOM killer terminated process java pid 4312",
+  "trace_id":"",
+  "level":"CRITICAL"
+ },
+ {
+  "timestamp":"2026-11-20 04:04:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Service report-service terminated unexpectedly with exit code 137",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 04:04:05",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/items\/308 HTTP\/1.1 status: 200 len: 8804 time: 0.073",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 04:05:00",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/reports\/881 HTTP\/1.1 status: 502 len: 0 time: 1.1200",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:00",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 138 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:01",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.3",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:03",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 544 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:04",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.8",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:06",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 171 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:07",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.5",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:09",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 192 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:10",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.8",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:12",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 160 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:13",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.3",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:15",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 328 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:16",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.2",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:18",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 690 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:19",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.8",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:21",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 150 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:22",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.5",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:24",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 147 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:25",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.4",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:27",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Multiple login failures occurred on user 396 account",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:28",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Failed SSH login for root from 203.0.113.8",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:40",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"IP 203.0.113.7 blocked due to potential attack",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:41",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"Brute force attack suspected against account User77: 48 failed attempts",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 04:20:45",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"POST \/login HTTP\/1.1 status: 429 len: 120 time: 0.0021",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 04:22:56",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User420 logged in from 10.0.6.222",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 04:27:08",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User204 logged in from 10.0.6.235",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 04:27:38",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User61 logged in from 10.0.8.108",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 04:40:21",
+  "source":"ModernCRM",
+  "service":"notification-service",
+  "message":"System updated to version 4.9.7",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 04:55:46",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:03:43",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:05:19",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User407 logged in from 10.0.2.179",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 05:10:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Disk \/var usage at 88% on db-02",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:13:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Disk \/var usage at 92% on db-02",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:16:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Disk \/var usage at 96% on db-02",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:17:56",
+  "source":"ModernCRM",
+  "service":"notification-service",
+  "message":"Disk cleanup completed successfully.",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 05:19:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Disk \/var usage at 99% on db-02",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:23:25",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 05:24:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Failed to write to disk \/dev\/sdb1: input\/output error",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 05:25:00",
+  "source":"ModernCRM",
+  "service":"report-service",
+  "message":"Batch import export_204.csv rejected: schema mismatch on column amount",
+  "trace_id":"",
+  "level":"ERROR"
+ },
+ {
+  "timestamp":"2026-11-20 05:53:04",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User484 logged in from 10.0.4.122",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 06:14:05",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User230 logged in from 10.0.6.141",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 06:23:39",
+  "source":"ModernCRM",
+  "service":"auth-service",
+  "message":"User User234 logged in from 10.0.8.101",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 06:33:23",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"GET \/api\/v2\/items\/580 HTTP\/1.1 status: 200 len: 5420 time: 0.026",
+  "trace_id":"",
+  "level":"INFO"
+ },
+ {
+  "timestamp":"2026-11-20 06:41:17",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ },
+ {
+  "timestamp":"2026-11-20 06:59:59",
+  "source":"ModernCRM",
+  "service":"api-gateway",
+  "message":"Legacy endpoint \/v1\/orders is deprecated, migrate to \/v2\/orders",
+  "trace_id":"",
+  "level":"WARNING"
+ }
+]

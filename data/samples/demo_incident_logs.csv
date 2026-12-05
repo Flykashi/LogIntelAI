@@ -1,0 +1,98 @@
+timestamp,source,service,message,trace_id,level
+2026-11-20 02:05:00,ModernCRM,order-service,hmm 42,,INFO
+2026-11-20 02:10:00,ModernCRM,postgres-primary,Out of memory: Kill process 2211 (postgres) score 912 or sacrifice child,,CRITICAL
+2026-11-20 02:10:04,ModernCRM,postgres-primary,Database connection refused: could not connect to postgres-primary:5432,,ERROR
+2026-11-20 02:10:10,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-52445,ERROR
+2026-11-20 02:10:12,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-52445,ERROR
+2026-11-20 02:10:15,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-52445,ERROR
+2026-11-20 02:10:16,ModernCRM,api-gateway,POST /api/v2/orders/3471 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-52445,ERROR
+2026-11-20 02:10:17,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-61750,ERROR
+2026-11-20 02:10:19,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-61750,ERROR
+2026-11-20 02:10:22,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-61750,ERROR
+2026-11-20 02:10:23,ModernCRM,api-gateway,POST /api/v2/orders/1791 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-61750,ERROR
+2026-11-20 02:10:24,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-19494,ERROR
+2026-11-20 02:10:26,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-19494,ERROR
+2026-11-20 02:10:29,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-19494,ERROR
+2026-11-20 02:10:30,ModernCRM,api-gateway,POST /api/v2/orders/9779 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-19494,ERROR
+2026-11-20 02:10:31,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-22337,ERROR
+2026-11-20 02:10:33,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-22337,ERROR
+2026-11-20 02:10:36,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-22337,ERROR
+2026-11-20 02:10:37,ModernCRM,api-gateway,POST /api/v2/orders/6991 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-22337,ERROR
+2026-11-20 02:10:38,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-86387,ERROR
+2026-11-20 02:10:40,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-86387,ERROR
+2026-11-20 02:10:43,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-86387,ERROR
+2026-11-20 02:10:44,ModernCRM,api-gateway,POST /api/v2/orders/1950 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-86387,ERROR
+2026-11-20 02:10:45,ModernCRM,payment-service,Connection to postgres-primary timed out after 30000ms,tr-76510,ERROR
+2026-11-20 02:10:47,ModernCRM,payment-service,Connection pool exhausted: 50/50 connections in use for postgres-primary,tr-76510,ERROR
+2026-11-20 02:10:50,ModernCRM,order-service,Upstream payment-service responded with status code 503,tr-76510,ERROR
+2026-11-20 02:10:51,ModernCRM,api-gateway,POST /api/v2/orders/4517 HTTP/1.1 status: 503 len: 0 time: 31.0021,tr-76510,ERROR
+2026-11-20 02:11:00,ModernCRM,order-service,Circuit breaker opened for payment-service after 12 consecutive failures,,ERROR
+2026-11-20 02:20:42,ModernCRM,auth-service,User User392 logged in from 10.0.8.147,,INFO
+2026-11-20 02:31:12,ModernCRM,auth-service,User User107 logged in from 10.0.7.42,,INFO
+2026-11-20 02:33:03,ModernCRM,notification-service,Disk cleanup completed successfully.,,INFO
+2026-11-20 02:49:35,ModernCRM,auth-service,User User289 logged in from 10.0.0.159,,INFO
+2026-11-20 02:53:30,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 02:56:21,ModernCRM,api-gateway,GET /api/v2/items/54 HTTP/1.1 status: 200 len: 1877 time: 0.010,,INFO
+2026-11-20 03:13:34,ModernCRM,auth-service,User User293 logged in from 10.0.4.144,,INFO
+2026-11-20 03:24:48,ModernCRM,notification-service,Disk cleanup completed successfully.,,INFO
+2026-11-20 03:26:39,ModernCRM,auth-service,User User253 logged in from 10.0.0.56,,INFO
+2026-11-20 03:30:00,ModernCRM,report-service,Memory usage 71% exceeds threshold on node-017,,WARNING
+2026-11-20 03:32:06,ModernCRM,api-gateway,GET /api/v2/items/585 HTTP/1.1 status: 200 len: 3278 time: 0.057,,INFO
+2026-11-20 03:33:16,ModernCRM,notification-service,Disk cleanup completed successfully.,,INFO
+2026-11-20 03:35:00,ModernCRM,report-service,Memory usage 78% exceeds threshold on node-017,,WARNING
+2026-11-20 03:40:00,ModernCRM,report-service,Memory usage 84% exceeds threshold on node-017,,WARNING
+2026-11-20 03:45:00,ModernCRM,report-service,Memory usage 91% exceeds threshold on node-017,,WARNING
+2026-11-20 03:45:31,ModernCRM,api-gateway,GET /api/v2/items/438 HTTP/1.1 status: 200 len: 5346 time: 0.069,,INFO
+2026-11-20 03:50:00,ModernCRM,report-service,Memory usage 95% exceeds threshold on node-017,,WARNING
+2026-11-20 03:55:00,ModernCRM,report-service,Memory usage 98% exceeds threshold on node-017,,WARNING
+2026-11-20 03:58:09,ModernCRM,auth-service,User User91 logged in from 10.0.2.60,,INFO
+2026-11-20 03:59:00,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 04:01:00,ModernCRM,report-service,JVM heap usage 99% with GC pause 4200ms in report-service,,ERROR
+2026-11-20 04:03:00,ModernCRM,report-service,OOM killer terminated process java pid 4312,,CRITICAL
+2026-11-20 04:04:00,ModernCRM,report-service,Service report-service terminated unexpectedly with exit code 137,,ERROR
+2026-11-20 04:04:05,ModernCRM,api-gateway,GET /api/v2/items/308 HTTP/1.1 status: 200 len: 8804 time: 0.073,,INFO
+2026-11-20 04:05:00,ModernCRM,api-gateway,GET /api/v2/reports/881 HTTP/1.1 status: 502 len: 0 time: 1.1200,,ERROR
+2026-11-20 04:20:00,ModernCRM,auth-service,Multiple login failures occurred on user 138 account,,WARNING
+2026-11-20 04:20:01,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.3,,WARNING
+2026-11-20 04:20:03,ModernCRM,auth-service,Multiple login failures occurred on user 544 account,,WARNING
+2026-11-20 04:20:04,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.8,,WARNING
+2026-11-20 04:20:06,ModernCRM,auth-service,Multiple login failures occurred on user 171 account,,WARNING
+2026-11-20 04:20:07,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.5,,WARNING
+2026-11-20 04:20:09,ModernCRM,auth-service,Multiple login failures occurred on user 192 account,,WARNING
+2026-11-20 04:20:10,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.8,,WARNING
+2026-11-20 04:20:12,ModernCRM,auth-service,Multiple login failures occurred on user 160 account,,WARNING
+2026-11-20 04:20:13,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.3,,WARNING
+2026-11-20 04:20:15,ModernCRM,auth-service,Multiple login failures occurred on user 328 account,,WARNING
+2026-11-20 04:20:16,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.2,,WARNING
+2026-11-20 04:20:18,ModernCRM,auth-service,Multiple login failures occurred on user 690 account,,WARNING
+2026-11-20 04:20:19,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.8,,WARNING
+2026-11-20 04:20:21,ModernCRM,auth-service,Multiple login failures occurred on user 150 account,,WARNING
+2026-11-20 04:20:22,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.5,,WARNING
+2026-11-20 04:20:24,ModernCRM,auth-service,Multiple login failures occurred on user 147 account,,WARNING
+2026-11-20 04:20:25,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.4,,WARNING
+2026-11-20 04:20:27,ModernCRM,auth-service,Multiple login failures occurred on user 396 account,,WARNING
+2026-11-20 04:20:28,ModernCRM,auth-service,Failed SSH login for root from 203.0.113.8,,WARNING
+2026-11-20 04:20:40,ModernCRM,auth-service,IP 203.0.113.7 blocked due to potential attack,,ERROR
+2026-11-20 04:20:41,ModernCRM,auth-service,Brute force attack suspected against account User77: 48 failed attempts,,ERROR
+2026-11-20 04:20:45,ModernCRM,api-gateway,POST /login HTTP/1.1 status: 429 len: 120 time: 0.0021,,WARNING
+2026-11-20 04:22:56,ModernCRM,auth-service,User User420 logged in from 10.0.6.222,,INFO
+2026-11-20 04:27:08,ModernCRM,auth-service,User User204 logged in from 10.0.6.235,,INFO
+2026-11-20 04:27:38,ModernCRM,auth-service,User User61 logged in from 10.0.8.108,,INFO
+2026-11-20 04:40:21,ModernCRM,notification-service,System updated to version 4.9.7,,INFO
+2026-11-20 04:55:46,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 05:03:43,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 05:05:19,ModernCRM,auth-service,User User407 logged in from 10.0.2.179,,INFO
+2026-11-20 05:10:00,ModernCRM,report-service,Disk /var usage at 88% on db-02,,WARNING
+2026-11-20 05:13:00,ModernCRM,report-service,Disk /var usage at 92% on db-02,,WARNING
+2026-11-20 05:16:00,ModernCRM,report-service,Disk /var usage at 96% on db-02,,WARNING
+2026-11-20 05:17:56,ModernCRM,notification-service,Disk cleanup completed successfully.,,INFO
+2026-11-20 05:19:00,ModernCRM,report-service,Disk /var usage at 99% on db-02,,WARNING
+2026-11-20 05:23:25,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 05:24:00,ModernCRM,report-service,Failed to write to disk /dev/sdb1: input/output error,,ERROR
+2026-11-20 05:25:00,ModernCRM,report-service,Batch import export_204.csv rejected: schema mismatch on column amount,,ERROR
+2026-11-20 05:53:04,ModernCRM,auth-service,User User484 logged in from 10.0.4.122,,INFO
+2026-11-20 06:14:05,ModernCRM,auth-service,User User230 logged in from 10.0.6.141,,INFO
+2026-11-20 06:23:39,ModernCRM,auth-service,User User234 logged in from 10.0.8.101,,INFO
+2026-11-20 06:33:23,ModernCRM,api-gateway,GET /api/v2/items/580 HTTP/1.1 status: 200 len: 5420 time: 0.026,,INFO
+2026-11-20 06:41:17,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING
+2026-11-20 06:59:59,ModernCRM,api-gateway,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",,WARNING

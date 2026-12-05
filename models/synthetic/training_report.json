@@ -1,0 +1,273 @@
+{
+  "run": "synthetic",
+  "dataset": "synthetic_logs.csv",
+  "dataset_sha256": "2eef4cb1b87b81ede853b2f8caf25b9f2ab99703f5ecf4d89694e5f0e8f4c8ef",
+  "seed": 42,
+  "trained_at": "2026-12-05T05:58:38.806914+00:00",
+  "split_sizes": {
+    "train": 2366,
+    "val": 878,
+    "test": 903
+  },
+  "split_leakage": {
+    "train_val_template_id_overlap": 0,
+    "train_test_template_id_overlap": 0,
+    "val_test_template_id_overlap": 0,
+    "train_val_masked_template_overlap": 0,
+    "train_test_masked_template_overlap": 0,
+    "val_test_masked_template_overlap": 0,
+    "any_overlap": false
+  },
+  "data_summary": {
+    "rows": 4147,
+    "templates": 252,
+    "class_counts": {
+      "HTTP Status": 779,
+      "User Action": 669,
+      "Resource Usage": 554,
+      "System Notification": 535,
+      "Workflow Error": 456,
+      "Security Alert": 406,
+      "System Error": 381,
+      "Deprecation Warning": 192,
+      "Unknown": 175
+    },
+    "imbalance_ratio_max_over_min": 4.45,
+    "by_provenance": {
+      "synthetic": 4147
+    },
+    "by_label_review_status": {
+      "synthetic_generated": 4147
+    },
+    "by_source": {
+      "ThirdPartyAPI": 773,
+      "ModernHR": 769,
+      "AnalyticsEngine": 760,
+      "ModernCRM": 760,
+      "BillingSystem": 757,
+      "LegacyCRM": 328
+    },
+    "classes_missing": []
+  },
+  "models": {
+    "tfidf_lr": {
+      "status": "trained",
+      "C": 0.25,
+      "calibrated": true,
+      "calibration": "sigmoid on group-disjoint half of validation",
+      "val": {
+        "accuracy": 0.7995444191343963,
+        "precision_macro": 0.7924593868643466,
+        "recall_macro": 0.7687168412465408,
+        "macro_f1": 0.7753475284459832,
+        "weighted_f1": 0.7952853889147173
+      },
+      "val_macro_f1_for_selection": 0.7588836817690637,
+      "test": {
+        "accuracy": 0.751937984496124,
+        "precision_macro": 0.8033615217230594,
+        "recall_macro": 0.7314685203141056,
+        "macro_f1": 0.738291397308022,
+        "weighted_f1": 0.7394887429252445
+      },
+      "test_ece": 0.07849806515282681,
+      "threshold": {
+        "recommended_threshold": 0.8,
+        "target_accepted_accuracy": 0.9,
+        "target_met": true,
+        "curve": [
+          {
+            "threshold": 0.3,
+            "coverage": 0.9951690821256038,
+            "accuracy_on_accepted": 0.7281553398058253
+          },
+          {
+            "threshold": 0.35,
+            "coverage": 0.9903381642512077,
+            "accuracy_on_accepted": 0.7292682926829268
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 0.9178743961352657,
+            "accuracy_on_accepted": 0.7473684210526316
+          },
+          {
+            "threshold": 0.45,
+            "coverage": 0.8695652173913043,
+            "accuracy_on_accepted": 0.775
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.7004830917874396,
+            "accuracy_on_accepted": 0.8413793103448276
+          },
+          {
+            "threshold": 0.55,
+            "coverage": 0.6545893719806763,
+            "accuracy_on_accepted": 0.8487084870848709
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.6183574879227053,
+            "accuracy_on_accepted": 0.84765625
+          },
+          {
+            "threshold": 0.65,
+            "coverage": 0.5676328502415459,
+            "accuracy_on_accepted": 0.8425531914893617
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.5434782608695652,
+            "accuracy_on_accepted": 0.8444444444444444
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.533816425120773,
+            "accuracy_on_accepted": 0.8506787330316742
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.39855072463768115,
+            "accuracy_on_accepted": 0.9757575757575757
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.16183574879227053,
+            "accuracy_on_accepted": 1.0
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.0,
+            "accuracy_on_accepted": null
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.0,
+            "accuracy_on_accepted": null
+          }
+        ]
+      },
+      "test_latency_ms_per_log": 0.037370674418567895,
+      "fit_seconds": 0.3741770739999879,
+      "version": "synthetic-tfidf_lr-C0.25-s42-202612050558"
+    },
+    "tfidf_svm": {
+      "status": "trained",
+      "C": 1.0,
+      "calibrated": true,
+      "calibration": "sigmoid on group-disjoint half of validation",
+      "val": {
+        "accuracy": 0.775626423690205,
+        "precision_macro": 0.7525953676745478,
+        "recall_macro": 0.7549548737583942,
+        "macro_f1": 0.7426849747214928,
+        "weighted_f1": 0.7572754746768454
+      },
+      "val_macro_f1_for_selection": 0.7340895864866126,
+      "test": {
+        "accuracy": 0.7641196013289037,
+        "precision_macro": 0.7893455097741362,
+        "recall_macro": 0.7472012663316272,
+        "macro_f1": 0.7423080045795003,
+        "weighted_f1": 0.7462533050566496
+      },
+      "test_ece": 0.08163845432241214,
+      "threshold": {
+        "recommended_threshold": 0.8,
+        "target_accepted_accuracy": 0.9,
+        "target_met": true,
+        "curve": [
+          {
+            "threshold": 0.3,
+            "coverage": 0.9927536231884058,
+            "accuracy_on_accepted": 0.681265206812652
+          },
+          {
+            "threshold": 0.35,
+            "coverage": 0.927536231884058,
+            "accuracy_on_accepted": 0.71875
+          },
+          {
+            "threshold": 0.4,
+            "coverage": 0.9082125603864735,
+            "accuracy_on_accepted": 0.726063829787234
+          },
+          {
+            "threshold": 0.45,
+            "coverage": 0.8888888888888888,
+            "accuracy_on_accepted": 0.7364130434782609
+          },
+          {
+            "threshold": 0.5,
+            "coverage": 0.8478260869565217,
+            "accuracy_on_accepted": 0.7435897435897436
+          },
+          {
+            "threshold": 0.55,
+            "coverage": 0.7657004830917874,
+            "accuracy_on_accepted": 0.804416403785489
+          },
+          {
+            "threshold": 0.6,
+            "coverage": 0.6642512077294686,
+            "accuracy_on_accepted": 0.8581818181818182
+          },
+          {
+            "threshold": 0.65,
+            "coverage": 0.5966183574879227,
+            "accuracy_on_accepted": 0.8421052631578947
+          },
+          {
+            "threshold": 0.7,
+            "coverage": 0.5531400966183575,
+            "accuracy_on_accepted": 0.834061135371179
+          },
+          {
+            "threshold": 0.75,
+            "coverage": 0.5458937198067633,
+            "accuracy_on_accepted": 0.8362831858407079
+          },
+          {
+            "threshold": 0.8,
+            "coverage": 0.45893719806763283,
+            "accuracy_on_accepted": 0.9263157894736842
+          },
+          {
+            "threshold": 0.85,
+            "coverage": 0.20772946859903382,
+            "accuracy_on_accepted": 0.8372093023255814
+          },
+          {
+            "threshold": 0.9,
+            "coverage": 0.0,
+            "accuracy_on_accepted": null
+          },
+          {
+            "threshold": 0.95,
+            "coverage": 0.0,
+            "accuracy_on_accepted": null
+          }
+        ]
+      },
+      "test_latency_ms_per_log": 0.03905945957916194,
+      "fit_seconds": 0.2563635580000323,
+      "version": "synthetic-tfidf_svm-C1.0-s42-202612050558"
+    },
+    "minilm_lr": {
+      "status": "pending",
+      "reason": "ModuleNotFoundError: No module named 'sentence_transformers'",
+      "how_to_train": "pip install torch sentence-transformers  (internet needed once for the model download), then rerun this command"
+    }
+  },
+  "embedding": {
+    "model": "all-MiniLM-L6-v2",
+    "genuine_transformer": false,
+    "backend": null,
+    "unavailable_reason": "ModuleNotFoundError: No module named 'sentence_transformers'"
+  },
+  "ranking_by_validation_macro_f1": [
+    "tfidf_lr",
+    "tfidf_svm"
+  ]
+}

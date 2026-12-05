@@ -1,0 +1,18 @@
+[
+  {
+    "version": "synthetic-tfidf_lr-C0.25-s42-202612050558",
+    "run": "synthetic",
+    "model": "tfidf_lr",
+    "val_macro_f1": 0.7588836817690637,
+    "embedding": "none",
+    "trained_at": "2026-12-05T05:58:38.806914+00:00"
+  },
+  {
+    "version": "synthetic-tfidf_svm-C1.0-s42-202612050558",
+    "run": "synthetic",
+    "model": "tfidf_svm",
+    "val_macro_f1": 0.7340895864866126,
+    "embedding": "none",
+    "trained_at": "2026-12-05T05:58:38.806914+00:00"
+  }
+]

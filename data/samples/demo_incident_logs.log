@@ -1,0 +1,97 @@
+2026-11-20 02:05:00 INFO order-service - hmm 42
+2026-11-20 02:10:00 CRITICAL postgres-primary - Out of memory: Kill process 2211 (postgres) score 912 or sacrifice child
+2026-11-20 02:10:04 ERROR postgres-primary - Database connection refused: could not connect to postgres-primary:5432
+2026-11-20 02:10:10 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:12 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:15 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:16 ERROR api-gateway - POST /api/v2/orders/3471 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:10:17 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:19 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:22 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:23 ERROR api-gateway - POST /api/v2/orders/1791 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:10:24 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:26 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:29 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:30 ERROR api-gateway - POST /api/v2/orders/9779 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:10:31 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:33 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:36 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:37 ERROR api-gateway - POST /api/v2/orders/6991 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:10:38 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:40 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:43 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:44 ERROR api-gateway - POST /api/v2/orders/1950 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:10:45 ERROR payment-service - Connection to postgres-primary timed out after 30000ms
+2026-11-20 02:10:47 ERROR payment-service - Connection pool exhausted: 50/50 connections in use for postgres-primary
+2026-11-20 02:10:50 ERROR order-service - Upstream payment-service responded with status code 503
+2026-11-20 02:10:51 ERROR api-gateway - POST /api/v2/orders/4517 HTTP/1.1 status: 503 len: 0 time: 31.0021
+2026-11-20 02:11:00 ERROR order-service - Circuit breaker opened for payment-service after 12 consecutive failures
+2026-11-20 02:20:42 INFO auth-service - User User392 logged in from 10.0.8.147
+2026-11-20 02:31:12 INFO auth-service - User User107 logged in from 10.0.7.42
+2026-11-20 02:33:03 INFO notification-service - Disk cleanup completed successfully.
+2026-11-20 02:49:35 INFO auth-service - User User289 logged in from 10.0.0.159
+2026-11-20 02:53:30 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 02:56:21 INFO api-gateway - GET /api/v2/items/54 HTTP/1.1 status: 200 len: 1877 time: 0.010
+2026-11-20 03:13:34 INFO auth-service - User User293 logged in from 10.0.4.144
+2026-11-20 03:24:48 INFO notification-service - Disk cleanup completed successfully.
+2026-11-20 03:26:39 INFO auth-service - User User253 logged in from 10.0.0.56
+2026-11-20 03:30:00 WARNING report-service - Memory usage 71% exceeds threshold on node-017
+2026-11-20 03:32:06 INFO api-gateway - GET /api/v2/items/585 HTTP/1.1 status: 200 len: 3278 time: 0.057
+2026-11-20 03:33:16 INFO notification-service - Disk cleanup completed successfully.
+2026-11-20 03:35:00 WARNING report-service - Memory usage 78% exceeds threshold on node-017
+2026-11-20 03:40:00 WARNING report-service - Memory usage 84% exceeds threshold on node-017
+2026-11-20 03:45:00 WARNING report-service - Memory usage 91% exceeds threshold on node-017
+2026-11-20 03:45:31 INFO api-gateway - GET /api/v2/items/438 HTTP/1.1 status: 200 len: 5346 time: 0.069
+2026-11-20 03:50:00 WARNING report-service - Memory usage 95% exceeds threshold on node-017
+2026-11-20 03:55:00 WARNING report-service - Memory usage 98% exceeds threshold on node-017
+2026-11-20 03:58:09 INFO auth-service - User User91 logged in from 10.0.2.60
+2026-11-20 03:59:00 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 04:01:00 ERROR report-service - JVM heap usage 99% with GC pause 4200ms in report-service
+2026-11-20 04:03:00 CRITICAL report-service - OOM killer terminated process java pid 4312
+2026-11-20 04:04:00 ERROR report-service - Service report-service terminated unexpectedly with exit code 137
+2026-11-20 04:04:05 INFO api-gateway - GET /api/v2/items/308 HTTP/1.1 status: 200 len: 8804 time: 0.073
+2026-11-20 04:05:00 ERROR api-gateway - GET /api/v2/reports/881 HTTP/1.1 status: 502 len: 0 time: 1.1200
+2026-11-20 04:20:00 WARNING auth-service - Multiple login failures occurred on user 138 account
+2026-11-20 04:20:01 WARNING auth-service - Failed SSH login for root from 203.0.113.3
+2026-11-20 04:20:03 WARNING auth-service - Multiple login failures occurred on user 544 account
+2026-11-20 04:20:04 WARNING auth-service - Failed SSH login for root from 203.0.113.8
+2026-11-20 04:20:06 WARNING auth-service - Multiple login failures occurred on user 171 account
+2026-11-20 04:20:07 WARNING auth-service - Failed SSH login for root from 203.0.113.5
+2026-11-20 04:20:09 WARNING auth-service - Multiple login failures occurred on user 192 account
+2026-11-20 04:20:10 WARNING auth-service - Failed SSH login for root from 203.0.113.8
+2026-11-20 04:20:12 WARNING auth-service - Multiple login failures occurred on user 160 account
+2026-11-20 04:20:13 WARNING auth-service - Failed SSH login for root from 203.0.113.3
+2026-11-20 04:20:15 WARNING auth-service - Multiple login failures occurred on user 328 account
+2026-11-20 04:20:16 WARNING auth-service - Failed SSH login for root from 203.0.113.2
+2026-11-20 04:20:18 WARNING auth-service - Multiple login failures occurred on user 690 account
+2026-11-20 04:20:19 WARNING auth-service - Failed SSH login for root from 203.0.113.8
+2026-11-20 04:20:21 WARNING auth-service - Multiple login failures occurred on user 150 account
+2026-11-20 04:20:22 WARNING auth-service - Failed SSH login for root from 203.0.113.5
+2026-11-20 04:20:24 WARNING auth-service - Multiple login failures occurred on user 147 account
+2026-11-20 04:20:25 WARNING auth-service - Failed SSH login for root from 203.0.113.4
+2026-11-20 04:20:27 WARNING auth-service - Multiple login failures occurred on user 396 account
+2026-11-20 04:20:28 WARNING auth-service - Failed SSH login for root from 203.0.113.8
+2026-11-20 04:20:40 ERROR auth-service - IP 203.0.113.7 blocked due to potential attack
+2026-11-20 04:20:41 ERROR auth-service - Brute force attack suspected against account User77: 48 failed attempts
+2026-11-20 04:20:45 WARNING api-gateway - POST /login HTTP/1.1 status: 429 len: 120 time: 0.0021
+2026-11-20 04:22:56 INFO auth-service - User User420 logged in from 10.0.6.222
+2026-11-20 04:27:08 INFO auth-service - User User204 logged in from 10.0.6.235
+2026-11-20 04:27:38 INFO auth-service - User User61 logged in from 10.0.8.108
+2026-11-20 04:40:21 INFO notification-service - System updated to version 4.9.7
+2026-11-20 04:55:46 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 05:03:43 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 05:05:19 INFO auth-service - User User407 logged in from 10.0.2.179
+2026-11-20 05:10:00 WARNING report-service - Disk /var usage at 88% on db-02
+2026-11-20 05:13:00 WARNING report-service - Disk /var usage at 92% on db-02
+2026-11-20 05:16:00 WARNING report-service - Disk /var usage at 96% on db-02
+2026-11-20 05:17:56 INFO notification-service - Disk cleanup completed successfully.
+2026-11-20 05:19:00 WARNING report-service - Disk /var usage at 99% on db-02
+2026-11-20 05:23:25 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 05:24:00 ERROR report-service - Failed to write to disk /dev/sdb1: input/output error
+2026-11-20 05:25:00 ERROR report-service - Batch import export_204.csv rejected: schema mismatch on column amount
+2026-11-20 05:53:04 INFO auth-service - User User484 logged in from 10.0.4.122
+2026-11-20 06:14:05 INFO auth-service - User User230 logged in from 10.0.6.141
+2026-11-20 06:23:39 INFO auth-service - User User234 logged in from 10.0.8.101
+2026-11-20 06:33:23 INFO api-gateway - GET /api/v2/items/580 HTTP/1.1 status: 200 len: 5420 time: 0.026
+2026-11-20 06:41:17 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders
+2026-11-20 06:59:59 WARNING api-gateway - Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders

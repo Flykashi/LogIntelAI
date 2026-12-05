@@ -1,0 +1,37 @@
+source,log_message,target_label,provenance
+ModernCRM,alice@corp logged in successfully from the mobile app,User Action,hand-written by project author; not generated from templates
+BillingSystem,Customer 5521 updated billing address,User Action,hand-written by project author; not generated from templates
+ModernHR,Employee onboarding form submitted by manager Priya,User Action,hand-written by project author; not generated from templates
+AnalyticsEngine,User Rahul exported the quarterly dashboard,User Action,hand-written by project author; not generated from templates
+ThirdPartyAPI,GET /v3/accounts/778 returned 404 Not Found,HTTP Status,hand-written by project author; not generated from templates
+ThirdPartyAPI,POST /payments/charge responded with 502 Bad Gateway after 3000 ms,HTTP Status,hand-written by project author; not generated from templates
+ModernCRM,"192.168.4.20 ""PUT /api/contacts/12 HTTP/1.1"" 200 512",HTTP Status,hand-written by project author; not generated from templates
+BillingSystem,Gateway returned HTTP 429 Too Many Requests for tenant 88,HTTP Status,hand-written by project author; not generated from templates
+ModernHR,Nightly payroll export finished without issues,System Notification,hand-written by project author; not generated from templates
+AnalyticsEngine,Index rebuild for events table completed,System Notification,hand-written by project author; not generated from templates
+ModernCRM,Service restarted by scheduled maintenance task,System Notification,hand-written by project author; not generated from templates
+BillingSystem,New software release 4.2.1 installed,System Notification,hand-written by project author; not generated from templates
+ThirdPartyAPI,Repeated invalid password attempts for admin account from 45.77.10.3,Security Alert,hand-written by project author; not generated from templates
+ModernCRM,Request blocked: payload contains <script> injection attempt,Security Alert,hand-written by project author; not generated from templates
+ModernHR,Attempt to read /etc/passwd via path traversal rejected,Security Alert,hand-written by project author; not generated from templates
+AnalyticsEngine,Firewall dropped connection from known malicious host 203.0.113.9,Security Alert,hand-written by project author; not generated from templates
+ModernCRM,Server memory almost full: 97% in use,Resource Usage,hand-written by project author; not generated from templates
+BillingSystem,"Database connections 100 of 100 are in use, new requests waiting",Resource Usage,hand-written by project author; not generated from templates
+AnalyticsEngine,Disk space on /data is down to 2% free,Resource Usage,hand-written by project author; not generated from templates
+ModernHR,Worker CPU pinned at 99% for ten minutes,Resource Usage,hand-written by project author; not generated from templates
+ModernCRM,Application crashed with stack overflow in module scheduler,System Error,hand-written by project author; not generated from templates
+BillingSystem,Cannot reach database host db-02: connection refused,System Error,hand-written by project author; not generated from templates
+AnalyticsEngine,Unexpected null reference while rendering report,System Error,hand-written by project author; not generated from templates
+ThirdPartyAPI,Disk write failed with I/O error on device sdc,System Error,hand-written by project author; not generated from templates
+LegacyCRM,Lead assignment for lead 3321 could not be completed,Workflow Error,hand-written by project author; not generated from templates
+LegacyCRM,Quote approval did not proceed past manager review,Workflow Error,hand-written by project author; not generated from templates
+BillingSystem,Monthly statement generation aborted: customer ledger missing,Workflow Error,hand-written by project author; not generated from templates
+AnalyticsEngine,"Data load step failed, 0 rows written to warehouse",Workflow Error,hand-written by project author; not generated from templates
+LegacyCRM,The old SOAP gateway will stop working next year; migrate to REST,Deprecation Warning,hand-written by project author; not generated from templates
+ModernCRM,Warning: parameter 'legacy_mode' is deprecated and ignored,Deprecation Warning,hand-written by project author; not generated from templates
+BillingSystem,This method is obsolete and slated for removal in 5.0,Deprecation Warning,hand-written by project author; not generated from templates
+ThirdPartyAPI,"Library jsonlib 1.x is outdated and unsupported, please upgrade",Deprecation Warning,hand-written by project author; not generated from templates
+ModernCRM,"Hey bro, chill ya!",Unknown,hand-written by project author; not generated from templates
+AnalyticsEngine,see you at lunch,Unknown,hand-written by project author; not generated from templates
+BillingSystem,xyzzy plugh,Unknown,hand-written by project author; not generated from templates
+ModernHR,???,Unknown,hand-written by project author; not generated from templates

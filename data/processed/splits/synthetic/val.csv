@@ -1,0 +1,879 @@
+source,log_message,target_label,template_id,rare_template,provenance,label_review_status
+ModernHR,Load balancer saw 301 from node-059 for /api/items/3416,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 200 from node-090 for /api/users/7993,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,Webhook delivery to /v2/orders/4098 failed with HTTP 400,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Session started for user User839 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+ModernCRM,Invoice 92909 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+BillingSystem,debug: x=188 y=188,Unknown,T230,False,synthetic,synthetic_generated
+BillingSystem,Got Internal Server Error (503) from node-019,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to mysql-main:5432,System Error,T143,False,synthetic,synthetic_generated
+ThirdPartyAPI,Credential stuffing detected against /login from 33.24.45.152,Security Alert,T106,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /api/users/9782 from 151.61.127.131,Security Alert,T087,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session a9315044,Security Alert,T095,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 102.207.125.205,System Error,T168,False,synthetic,synthetic_generated
+ThirdPartyAPI,Index customers rebuilt in 0.9037s,System Notification,T080,False,synthetic,synthetic_generated
+ThirdPartyAPI,Credential stuffing detected against /login from 195.233.236.77,Security Alert,T106,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /api/items/5342../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernCRM,Load balancer saw 201 from web-08 for /api/login/9580,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 96.5.145.112,System Error,T168,False,synthetic,synthetic_generated
+ThirdPartyAPI,Failed to mount volume /dev/sdb1: no such device,System Error,T152,True,synthetic,synthetic_generated
+BillingSystem,stuff happened 51,Unknown,T249,False,synthetic,synthetic_generated
+ModernCRM,Session started for user User571 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call POST /payments/79326 finished: code 403,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,Invoice 92104 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+BillingSystem,User680 uploaded avatar image data_2493.csv,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,CPU usage at 82% on host node-083,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,Got Service Unavailable (429) from node-027,HTTP Status,T046,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User507 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+BillingSystem,Broken pipe while writing response to 3.58.83.110,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,Payment reconciliation step failed for batch 7973,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Directory traversal attempt blocked: /v2/users/4142../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ThirdPartyAPI,Session started for user User738 on device Win11-Chrome,User Action,T008,False,synthetic,synthetic_generated
+AnalyticsEngine,Memory usage 93% exceeds threshold on web-05,Resource Usage,T114,False,synthetic,synthetic_generated
+ThirdPartyAPI,New node node-059 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 30451 created by User66,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,REST call PUT /products/64131 finished: code 404,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Spring 8.13.8 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+AnalyticsEngine,GET /v2/health/754 -> 201,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow b89f52d2 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+BillingSystem,Throttling applied: CPU quota exceeded for container order-service,Resource Usage,T134,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to redis-cache:1433,System Error,T143,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of payment-service completed at 20:15,System Notification,T082,False,synthetic,synthetic_generated
+ModernCRM,User User473 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernHR,Document signing flow 10ac72bd expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,Multiple login failures occurred on user 82094 account,Security Alert,T086,False,synthetic,synthetic_generated
+AnalyticsEngine,Lead 1400 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+AnalyticsEngine,User873 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ModernCRM,Index sessions rebuilt in 0.4164s,System Notification,T080,False,synthetic,synthetic_generated
+AnalyticsEngine,System updated to version 6.13.5,System Notification,T059,False,synthetic,synthetic_generated
+BillingSystem,Memory usage 83% exceeds threshold on node-047,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,User283 shared document data_3110.csv with team billing,User Action,T019,False,synthetic,synthetic_generated
+LegacyCRM,Legacy storage driver devicemapper will be dropped in the next major version,Deprecation Warning,T209,True,synthetic,synthetic_generated
+ModernCRM,System updated to version 9.18.5,System Notification,T059,False,synthetic,synthetic_generated
+ThirdPartyAPI,Database connection refused: could not connect to mysql-main:6379,System Error,T143,False,synthetic,synthetic_generated
+BillingSystem,Memory usage 86% exceeds threshold on node-111,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Circuit breaker opened for search-service after 165 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+AnalyticsEngine,Response status 201 on GET /api/items/3585 (client 6.135.123.1),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Disk write latency 20195ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+BillingSystem,Lead 67077 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernHR,CSRF token mismatch rejected for session 4e19392b,Security Alert,T095,False,synthetic,synthetic_generated
+BillingSystem,Container order-service reached memory limit 130Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User681 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 42623ms on vol-0434,Resource Usage,T128,False,synthetic,synthetic_generated
+BillingSystem,REST call GET /reports/52097 finished: code 302,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Unauthorized access attempt to /v1/orders/1971 from 169.240.137.47,Security Alert,T087,False,synthetic,synthetic_generated
+ModernHR,Index orders rebuilt in 0.2985s,System Notification,T080,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 47974 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+BillingSystem,Configuration reloaded for service auth-service,System Notification,T064,False,synthetic,synthetic_generated
+ModernCRM,Replication lag detected: replica web-07 is 57s behind primary,System Error,T150,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow a510f7b4 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /v1/health/7502../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+BillingSystem,Webhook delivery to /api/users/7434 failed with HTTP 408,HTTP Status,T054,False,synthetic,synthetic_generated
+ThirdPartyAPI,Container order-service reached memory limit 147Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernHR,Admin User298 impersonated user User969 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to mysql-main:1433,System Error,T143,False,synthetic,synthetic_generated
+ModernHR,Index audit rebuilt in 0.8307s,System Notification,T080,False,synthetic,synthetic_generated
+BillingSystem,GET /v1/orders/4193 -> 429,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernCRM,User135 shared document report_367.pdf with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,TBD d5b1f09d,Unknown,T251,False,synthetic,synthetic_generated
+ModernHR,Session started for user User805 on device Win11-Chrome,User Action,T008,False,synthetic,synthetic_generated
+AnalyticsEngine,Replication lag detected: replica node-038 is 175s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /v1/health/3186../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ThirdPartyAPI,Month-end close blocked: unreconciled entries in batch 42761,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernHR,Replication lag detected: replica web-15 is 161s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernHR,foo bar baz 2,Unknown,T236,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 9db564b5 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to postgres-primary:1433,System Error,T143,False,synthetic,synthetic_generated
+AnalyticsEngine,Session started for user User675 on device iPhone,User Action,T008,False,synthetic,synthetic_generated
+LegacyCRM,Lead 78836 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 50009 created by User781,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,Invoice 33636 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernHR,Document signing flow 0ef473a2 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,Account with ID 71697 created by User977,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,foo bar baz 120,Unknown,T236,False,synthetic,synthetic_generated
+ModernHR,TBD 79465f66,Unknown,T251,False,synthetic,synthetic_generated
+ModernCRM,DeprecationWarning: get_data is deprecated and will be removed in 5.5.8,Deprecation Warning,T210,False,synthetic,synthetic_generated
+AnalyticsEngine,User User522 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernCRM,Disk write latency 59417ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+LegacyCRM,OpenSSL 9.6.8 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+BillingSystem,Memory usage 81% exceeds threshold on node-027,Resource Usage,T114,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v2/orders/9138 failed with HTTP 401,HTTP Status,T054,False,synthetic,synthetic_generated
+BillingSystem,Response status 504 on PUT /api/health/8675 (client 92.197.150.60),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 32385 created by User60,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 92% on host node-089,Resource Usage,T113,False,synthetic,synthetic_generated
+ThirdPartyAPI,Payment reconciliation step failed for batch 55332,Workflow Error,T177,False,synthetic,synthetic_generated
+ModernHR,CPU usage at 87% on host db-02,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernHR,REST call DELETE /users/35469 finished: code 201,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Replication lag detected: replica db-02 is 31s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernHR,Session started for user User425 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,CPU usage at 88% on host db-05,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 56461 created by User988,User Action,T003,False,synthetic,synthetic_generated
+ModernCRM,User149 uploaded avatar image report_196.pdf,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 81% on host node-106,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 100% on host web-13,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernCRM,Unauthorized access attempt to /v2/login/6153 from 242.212.231.31,Security Alert,T087,False,synthetic,synthetic_generated
+ModernCRM,REST call PUT /users/40789 finished: code 200,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,Account with ID 12226 created by User750,User Action,T003,False,synthetic,synthetic_generated
+ModernCRM,User103 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,stuff happened 162,Unknown,T249,False,synthetic,synthetic_generated
+AnalyticsEngine,Memory usage 93% exceeds threshold on web-03,Resource Usage,T114,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 41629 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v1/orders/4010 failed with HTTP 504,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Credential stuffing detected against /login from 244.249.93.102,Security Alert,T106,False,synthetic,synthetic_generated
+BillingSystem,System updated to version 5.15.1,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Forbidden (429) from node-022,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,User679 shared document data_3476.csv with team admin,User Action,T019,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User476 impersonated user User209 for support,User Action,T028,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 80.43.185.51,Security Alert,T106,False,synthetic,synthetic_generated
+ModernCRM,Scheduled restart of search-service completed at 15:30,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,User868 shared document data_6581.csv with team billing,User Action,T019,False,synthetic,synthetic_generated
+ThirdPartyAPI,User179 shared document report_54.pdf with team billing,User Action,T019,False,synthetic,synthetic_generated
+ModernCRM,POST /v1/orders/4934 -> 401,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernCRM,Circuit breaker opened for report-service after 32 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ModernCRM,User384 shared document export.xlsx with team admin,User Action,T019,False,synthetic,synthetic_generated
+ModernCRM,Memory usage 80% exceeds threshold on db-04,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Load balancer saw 429 from web-03 for /api/orders/3311,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,DeprecationWarning: get_data is deprecated and will be removed in 4.2.9,Deprecation Warning,T210,False,synthetic,synthetic_generated
+BillingSystem,Replication lag detected: replica node-034 is 28s behind primary,System Error,T150,False,synthetic,synthetic_generated
+AnalyticsEngine,User48 uploaded avatar image data_5315.csv,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,Database connection refused: could not connect to postgres-primary:6379,System Error,T143,False,synthetic,synthetic_generated
+AnalyticsEngine,User426 shared document export.xlsx with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,Admin User451 impersonated user User426 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,Load balancer saw 500 from web-14 for /v1/health/8269,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,New node node-056 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User883 impersonated user User736 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,Credential stuffing detected against /login from 43.121.113.109,Security Alert,T106,False,synthetic,synthetic_generated
+ModernCRM,Replication lag detected: replica web-20 is 123s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernCRM,Configuration reloaded for service notification-service,System Notification,T064,False,synthetic,synthetic_generated
+AnalyticsEngine,Load balancer saw 400 from web-05 for /v2/health/9160,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Document signing flow 70c69b42 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernCRM,Load balancer saw 400 from db-02 for /api/items/5545,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,CSRF token mismatch rejected for session 322c3dae,Security Alert,T095,False,synthetic,synthetic_generated
+ModernHR,foo bar baz 72,Unknown,T236,False,synthetic,synthetic_generated
+ModernHR,CPU usage at 100% on host db-01,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,TBD 01f39146,Unknown,T251,False,synthetic,synthetic_generated
+ModernHR,CPU usage at 87% on host node-074,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernCRM,REST call POST /payments/23361 finished: code 200,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,REST call GET /reports/65478 finished: code 502,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,GET /v1/orders/6829 -> 403,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernCRM,DELETE /v1/orders/1557 -> 503,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 52076 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernHR,test message please ignore 107,Unknown,T235,False,synthetic,synthetic_generated
+BillingSystem,Replication lag detected: replica web-07 is 28s behind primary,System Error,T150,False,synthetic,synthetic_generated
+AnalyticsEngine,New node node-041 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ModernHR,Brute force attack suspected against account User570: 180 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,CPU usage at 88% on host web-15,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,DeprecationWarning: old_hash is deprecated and will be removed in 8.5.2,Deprecation Warning,T210,False,synthetic,synthetic_generated
+BillingSystem,User User727 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,Disk write latency 41606ms on vol-4882,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,Session started for user User528 on device Win11-Chrome,User Action,T008,False,synthetic,synthetic_generated
+ThirdPartyAPI,Admin User834 impersonated user User336 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 9.18.4,System Notification,T059,False,synthetic,synthetic_generated
+ModernCRM,Load balancer saw 408 from db-03 for /api/items/1162,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernHR,Replication lag detected: replica node-022 is 136s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernCRM,requests 9.17.7 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+ModernHR,Session started for user User294 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,Brute force attack suspected against account User689: 46 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,Disk write latency 52868ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,User455 shared document report_974.pdf with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 23027ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+LegacyCRM,The FTP upload module is legacy and slated for removal,Deprecation Warning,T216,False,synthetic,synthetic_generated
+ModernHR,Document signing flow 05112d7f expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+BillingSystem,Scheduled restart of order-service completed at 05:57,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,GET /v2/users/7896 -> 400,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernHR,New node node-104 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 73063 created by User170,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,Credential stuffing detected against /login from 66.98.119.79,Security Alert,T106,False,synthetic,synthetic_generated
+ModernCRM,CPU usage at 90% on host db-05,Resource Usage,T113,False,synthetic,synthetic_generated
+ThirdPartyAPI,Account with ID 58422 created by User922,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,stuff happened 93,Unknown,T249,False,synthetic,synthetic_generated
+BillingSystem,POST /api/orders/9662 -> 404,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,New node db-01 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 68970,Workflow Error,T177,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 48167 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+BillingSystem,User808 shared document Handler.java with team editor,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of api-gateway completed at 18:53,System Notification,T082,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Service Unavailable (408) from node-113,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,POST /api/health/6558 -> 403,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernHR,Replication lag detected: replica node-036 is 159s behind primary,System Error,T150,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 429 from node-025 for /v1/health/9036,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,Document signing flow 09028dd7 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernHR,User309 shared document data_7505.csv with team admin,User Action,T019,False,synthetic,synthetic_generated
+ModernCRM,DELETE /v2/login/7607 -> 200,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 66160,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,debug: x=112 y=112,Unknown,T230,False,synthetic,synthetic_generated
+ModernCRM,Configuration reloaded for service order-service,System Notification,T064,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 138.40.142.187,Security Alert,T106,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 1.9.9,System Notification,T059,False,synthetic,synthetic_generated
+ModernHR,foo bar baz 127,Unknown,T236,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /v2/health/4214 from 24.30.251.26,Security Alert,T087,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User297 impersonated user User658 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v2/login/894 failed with HTTP 500,HTTP Status,T054,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User453 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,Payment reconciliation step failed for batch 67512,Workflow Error,T177,False,synthetic,synthetic_generated
+LegacyCRM,Lead 96397 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernCRM,New node node-064 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: get_data is deprecated and will be removed in 7.4.2,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ThirdPartyAPI,Response status 201 on PUT /v2/users/6869 (client 52.165.227.205),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Response status 201 on GET /api/users/2142 (client 51.211.103.96),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Container report-service reached memory limit 130Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Service Unavailable (504) from node-006,HTTP Status,T046,False,synthetic,synthetic_generated
+LegacyCRM,Lead 19882 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+BillingSystem,Unauthorized access attempt to /api/users/6117 from 139.253.44.201,Security Alert,T087,False,synthetic,synthetic_generated
+ThirdPartyAPI,Response status 504 on POST /v2/login/7308 (client 227.39.9.158),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Got Forbidden (408) from node-081,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernCRM,ETL stage notify produced zero rows unexpectedly,Workflow Error,T180,False,synthetic,synthetic_generated
+AnalyticsEngine,Replication lag detected: replica db-05 is 4s behind primary,System Error,T150,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to redis-cache:5432,System Error,T143,False,synthetic,synthetic_generated
+ModernHR,Database connection refused: could not connect to redis-cache:6379,System Error,T143,False,synthetic,synthetic_generated
+AnalyticsEngine,CSRF token mismatch rejected for session 32a4a8a4,Security Alert,T095,False,synthetic,synthetic_generated
+ModernHR,Account with ID 94447 created by User320,User Action,T003,False,synthetic,synthetic_generated
+ThirdPartyAPI,Multiple login failures occurred on user 85399 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,Throttling applied: CPU quota exceeded for container payment-service,Resource Usage,T134,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v1/health/5127 failed with HTTP 401,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Multiple login failures occurred on user 97457 account,Security Alert,T086,False,synthetic,synthetic_generated
+ModernCRM,User User125 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernHR,Got Internal Server Error (408) from node-095,HTTP Status,T046,False,synthetic,synthetic_generated
+BillingSystem,Container order-service reached memory limit 18Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User524 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /v2/users/4019 from 213.181.215.228,Security Alert,T087,False,synthetic,synthetic_generated
+AnalyticsEngine,Index audit rebuilt in 0.6284s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,User481 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ModernCRM,"Legacy endpoint /v1/servers is deprecated, migrate to /v2/servers",Deprecation Warning,T200,False,synthetic,synthetic_generated
+ModernCRM,stuff happened 8,Unknown,T249,False,synthetic,synthetic_generated
+ModernCRM,... 138,Unknown,T245,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 11097,Workflow Error,T177,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 66.155.192.239,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,Response status 201 on PUT /api/orders/7553 (client 13.44.237.147),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Index sessions rebuilt in 0.1237s,System Notification,T080,False,synthetic,synthetic_generated
+BillingSystem,Disk write latency 55867ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+LegacyCRM,Lead 26320 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernHR,Brute force attack suspected against account User651: 68 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,Account with ID 67542 created by User935,User Action,T003,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 2.18.7,System Notification,T059,False,synthetic,synthetic_generated
+ModernHR,Response status 401 on GET /v1/login/4263 (client 210.254.45.8),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Memory usage 82% exceeds threshold on node-069,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Container search-service reached memory limit 22Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernHR,Unauthorized access attempt to /api/orders/4883 from 100.26.82.37,Security Alert,T087,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 228.6.103.148,System Error,T168,False,synthetic,synthetic_generated
+ModernCRM,Multiple login failures occurred on user 85661 account,Security Alert,T086,False,synthetic,synthetic_generated
+BillingSystem,Response status 503 on DELETE /v2/orders/6271 (client 175.110.45.91),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,CPU usage at 81% on host web-04,Resource Usage,T113,False,synthetic,synthetic_generated
+ThirdPartyAPI,Account with ID 10071 created by User779,User Action,T003,False,synthetic,synthetic_generated
+ThirdPartyAPI,Index orders rebuilt in 0.5472s,System Notification,T080,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 14737,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Response status 201 on PUT /v1/health/9602 (client 26.87.78.83),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Session started for user User181 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+AnalyticsEngine,Network bandwidth saturated on interface eth0 at 89%,Resource Usage,T121,False,synthetic,synthetic_generated
+AnalyticsEngine,debug: x=76 y=76,Unknown,T230,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow b95d43d6 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernHR,POST /v2/items/3305 -> 400,HTTP Status,T042,False,synthetic,synthetic_generated
+BillingSystem,Index customers rebuilt in 0.6472s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,Response status 404 on PUT /v2/login/2947 (client 7.82.153.57),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Month-end close blocked: unreconciled entries in batch 89055,Workflow Error,T188,False,synthetic,synthetic_generated
+AnalyticsEngine,User458 uploaded avatar image Handler.java,User Action,T016,False,synthetic,synthetic_generated
+ModernHR,Got Forbidden (404) from node-049,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,PUT /api/items/9448 -> 500,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernHR,Multiple login failures occurred on user 25824 account,Security Alert,T086,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: old_hash is deprecated and will be removed in 3.4.8,Deprecation Warning,T210,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 30355,Workflow Error,T177,False,synthetic,synthetic_generated
+ModernHR,Broken pipe while writing response to 87.117.136.200,System Error,T168,False,synthetic,synthetic_generated
+ModernCRM,... 26,Unknown,T245,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 502 on PUT /api/items/2873 (client 97.79.188.177),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,foo bar baz 92,Unknown,T236,False,synthetic,synthetic_generated
+AnalyticsEngine,test message please ignore 96,Unknown,T235,False,synthetic,synthetic_generated
+ThirdPartyAPI,Document signing flow 04786088 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+BillingSystem,Index orders rebuilt in 0.0205s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,User User231 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+AnalyticsEngine,New node web-14 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /v1/users/4991 from 146.105.115.22,Security Alert,T087,False,synthetic,synthetic_generated
+BillingSystem,TBD 8874a1c5,Unknown,T251,False,synthetic,synthetic_generated
+ModernHR,Admin User495 impersonated user User251 for support,User Action,T028,False,synthetic,synthetic_generated
+ModernHR,DeprecationWarning: parse_cfg is deprecated and will be removed in 5.17.7,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ThirdPartyAPI,Session started for user User413 on device Win11-Chrome,User Action,T008,False,synthetic,synthetic_generated
+ModernCRM,Response status 204 on PUT /v1/orders/3900 (client 89.252.82.43),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 157.189.111.195,Security Alert,T106,False,synthetic,synthetic_generated
+ModernHR,User515 uploaded avatar image data_9670.csv,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,Circuit breaker opened for notification-service after 26 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ModernHR,Credential stuffing detected against /login from 130.21.110.186,Security Alert,T106,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /api/users/9592 failed with HTTP 504,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,stuff happened 7,Unknown,T249,False,synthetic,synthetic_generated
+LegacyCRM,Obsolete header X-LegacyCursor ignored; use standard header,Deprecation Warning,T219,False,synthetic,synthetic_generated
+ModernHR,REST call GET /servers/41352 finished: code 400,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,User213 shared document report_222.pdf with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,REST call POST /orders/20750 finished: code 200,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,User326 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 5.0.1,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Index sessions rebuilt in 0.7499s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,ETL stage load produced zero rows unexpectedly,Workflow Error,T180,False,synthetic,synthetic_generated
+ModernHR,New node web-06 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ModernHR,Response status 200 on POST /v1/login/3620 (client 164.145.27.240),HTTP Status,T038,False,synthetic,synthetic_generated
+LegacyCRM,ETL stage validate produced zero rows unexpectedly,Workflow Error,T180,False,synthetic,synthetic_generated
+BillingSystem,GET /v1/login/7773 -> 500,HTTP Status,T042,False,synthetic,synthetic_generated
+BillingSystem,New node web-04 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ModernHR,debug: x=158 y=158,Unknown,T230,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got Service Unavailable (301) from db-03,HTTP Status,T046,False,synthetic,synthetic_generated
+BillingSystem,Multiple login failures occurred on user 12161 account,Security Alert,T086,False,synthetic,synthetic_generated
+BillingSystem,Memory usage 86% exceeds threshold on web-04,Resource Usage,T114,False,synthetic,synthetic_generated
+BillingSystem,... 13,Unknown,T245,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 2.160.213.100,System Error,T168,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call POST /products/38586 finished: code 403,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,GET /v2/orders/1742 -> 403,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,log4j 4.13.9 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+AnalyticsEngine,Webhook delivery to /v2/orders/2800 failed with HTTP 504,HTTP Status,T054,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 75460,Workflow Error,T177,False,synthetic,synthetic_generated
+ModernCRM,Memory usage 93% exceeds threshold on web-13,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,User473 uploaded avatar image Handler.java,User Action,T016,False,synthetic,synthetic_generated
+LegacyCRM,Spring 2.11.5 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+AnalyticsEngine,System updated to version 3.19.4,System Notification,T059,False,synthetic,synthetic_generated
+ThirdPartyAPI,Directory traversal attempt blocked: /v2/login/6408../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernCRM,Admin User248 impersonated user User478 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica db-04 is 145s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ThirdPartyAPI,Process java exited with signal SIGSEGV,System Error,T156,False,synthetic,synthetic_generated
+ModernCRM,Directory traversal attempt blocked: /v2/items/4783../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+AnalyticsEngine,Scheduled restart of inventory-service completed at 18:58,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,DELETE /v1/health/6910 -> 429,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,Multiple login failures occurred on user 45433 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,Response status 301 on GET /v2/login/7860 (client 140.201.125.89),HTTP Status,T038,False,synthetic,synthetic_generated
+AnalyticsEngine,TBD 5ddc46f0,Unknown,T251,False,synthetic,synthetic_generated
+BillingSystem,Replication lag detected: replica db-03 is 146s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernCRM,New node db-04 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 246.130.224.205,System Error,T168,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 2f1835b1 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernCRM,Container notification-service reached memory limit 35Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 83% on host node-055,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernCRM,Directory traversal attempt blocked: /v1/orders/7573../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernCRM,Replication lag detected: replica db-02 is 19s behind primary,System Error,T150,False,synthetic,synthetic_generated
+BillingSystem,User User563 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,Brute force attack suspected against account User662: 2 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 15679 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernCRM,Index customers rebuilt in 0.0260s,System Notification,T080,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load balancer saw 403 from node-005 for /v1/health/8027,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User319 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+BillingSystem,Document signing flow 293db7fa expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,User282 shared document Handler.java with team billing,User Action,T019,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 55378 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 8.5.8,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,User User511 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call DELETE /payments/84858 finished: code 429,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,Index sessions rebuilt in 0.8682s,System Notification,T080,False,synthetic,synthetic_generated
+ModernHR,Container auth-service reached memory limit 146Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernCRM,Account with ID 75364 created by User970,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session b805ae3c,Security Alert,T095,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 201 from db-01 for /api/items/7703,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Directory traversal attempt blocked: /api/orders/4106../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /api/health/6776 failed with HTTP 400,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Admin User786 impersonated user User586 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,Scheduled restart of search-service completed at 04:56,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,New node node-073 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /v1/orders/4718../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /v2/orders/5570 from 112.47.107.7,Security Alert,T087,False,synthetic,synthetic_generated
+ModernHR,REST call POST /reports/97615 finished: code 429,HTTP Status,T049,False,synthetic,synthetic_generated
+LegacyCRM,Lead 56442 not converted: required field amount missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernCRM,TBD 5fe19173,Unknown,T251,False,synthetic,synthetic_generated
+LegacyCRM,"Legacy endpoint /v1/payments is deprecated, migrate to /v2/payments",Deprecation Warning,T200,False,synthetic,synthetic_generated
+ThirdPartyAPI,User117 shared document export.xlsx with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ThirdPartyAPI,Admin User510 impersonated user User911 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,Admin User779 impersonated user User380 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,REST call GET /users/14405 finished: code 302,HTTP Status,T049,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 0182c481 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernHR,Broken pipe while writing response to 193.19.197.176,System Error,T168,False,synthetic,synthetic_generated
+BillingSystem,Month-end close blocked: unreconciled entries in batch 5112,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,REST call GET /orders/35400 finished: code 408,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 74.148.115.248,Security Alert,T106,False,synthetic,synthetic_generated
+ThirdPartyAPI,Account with ID 82959 created by User306,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,test message please ignore 115,Unknown,T235,False,synthetic,synthetic_generated
+ModernHR,Memory usage 93% exceeds threshold on db-05,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Scheduled restart of search-service completed at 07:45,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /v1/users/5360../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of report-service completed at 13:54,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,Payment reconciliation step failed for batch 39901,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Webhook delivery to /v1/health/4732 failed with HTTP 429,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,System updated to version 1.18.7,System Notification,T059,False,synthetic,synthetic_generated
+ModernHR,Load balancer saw 404 from web-16 for /v1/login/5304,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /api/health/7401 failed with HTTP 201,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,System updated to version 8.14.8,System Notification,T059,False,synthetic,synthetic_generated
+ModernCRM,User User418 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/orders/8531 failed with HTTP 201,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Unauthorized access attempt to /v2/orders/4413 from 16.82.119.142,Security Alert,T087,False,synthetic,synthetic_generated
+ModernCRM,Container search-service reached memory limit 152Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernCRM,Process nginx exited with signal SIGSEGV,System Error,T156,False,synthetic,synthetic_generated
+ModernCRM,Scheduled restart of auth-service completed at 06:07,System Notification,T082,False,synthetic,synthetic_generated
+ModernCRM,Month-end close blocked: unreconciled entries in batch 35953,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernHR,User User449 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 28615ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 86% exceeds threshold on web-19,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Admin User145 impersonated user User100 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,REST call PUT /reports/98376 finished: code 404,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Memory usage 82% exceeds threshold on web-18,Resource Usage,T114,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 76885,Workflow Error,T177,False,synthetic,synthetic_generated
+ThirdPartyAPI,Response status 204 on DELETE /v1/health/5199 (client 45.182.248.144),HTTP Status,T038,False,synthetic,synthetic_generated
+ThirdPartyAPI,Container api-gateway reached memory limit 43Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 36.198.198.18,System Error,T168,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 9a0664b9 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,Throttling applied: CPU quota exceeded for container inventory-service,Resource Usage,T134,False,synthetic,synthetic_generated
+AnalyticsEngine,Scheduled restart of report-service completed at 13:53,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,System updated to version 3.16.4,System Notification,T059,False,synthetic,synthetic_generated
+ModernCRM,Throttling applied: CPU quota exceeded for container report-service,Resource Usage,T134,False,synthetic,synthetic_generated
+ModernCRM,Network bandwidth saturated on interface eth0 at 80%,Resource Usage,T121,False,synthetic,synthetic_generated
+ModernHR,CPU usage at 93% on host db-03,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 83% on host db-03,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernHR,test message please ignore 54,Unknown,T235,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 86459 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 93% exceeds threshold on web-01,Resource Usage,T114,False,synthetic,synthetic_generated
+BillingSystem,User290 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,Multiple login failures occurred on user 88097 account,Security Alert,T086,False,synthetic,synthetic_generated
+BillingSystem,Network bandwidth saturated on interface eth0 at 86%,Resource Usage,T121,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User997 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,Throttling applied: CPU quota exceeded for container search-service,Resource Usage,T134,False,synthetic,synthetic_generated
+ModernCRM,Container order-service reached memory limit 81Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Bad Gateway (404) from web-18,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v1/items/2620 failed with HTTP 401,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/health/5324 failed with HTTP 503,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernCRM,Month-end close blocked: unreconciled entries in batch 82811,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,REST call POST /orders/72855 finished: code 400,HTTP Status,T049,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call PUT /products/63410 finished: code 403,HTTP Status,T049,False,synthetic,synthetic_generated
+ThirdPartyAPI,test message please ignore 170,Unknown,T235,False,synthetic,synthetic_generated
+BillingSystem,Unauthorized access attempt to /api/login/2360 from 47.66.197.23,Security Alert,T087,False,synthetic,synthetic_generated
+ModernHR,Multiple login failures occurred on user 7005 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,Network bandwidth saturated on interface eth0 at 100%,Resource Usage,T121,False,synthetic,synthetic_generated
+ModernHR,Backup completed successfully.,System Notification,T058,False,synthetic,synthetic_generated
+ThirdPartyAPI,Brute force attack suspected against account User781: 102 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ThirdPartyAPI,Container order-service reached memory limit 94Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 62619,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernCRM,Multiple login failures occurred on user 74537 account,Security Alert,T086,False,synthetic,synthetic_generated
+BillingSystem,User700 uploaded avatar image report_510.pdf,User Action,T016,False,synthetic,synthetic_generated
+ModernCRM,Directory traversal attempt blocked: /v1/users/9317../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernCRM,User765 uploaded avatar image data_1481.csv,User Action,T016,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 200 on GET /api/items/2321 (client 199.29.217.135),HTTP Status,T038,False,synthetic,synthetic_generated
+AnalyticsEngine,Network bandwidth saturated on interface eth0 at 82%,Resource Usage,T121,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load balancer saw 408 from node-053 for /v2/orders/1578,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Session started for user User152 on device iPhone,User Action,T008,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load balancer saw 504 from web-07 for /v2/orders/5914,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernHR,"Legacy endpoint /v1/reports is deprecated, migrate to /v2/reports",Deprecation Warning,T200,False,synthetic,synthetic_generated
+LegacyCRM,ETL stage transform produced zero rows unexpectedly,Workflow Error,T180,False,synthetic,synthetic_generated
+BillingSystem,User User664 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call PUT /payments/59306 finished: code 204,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,CSRF token mismatch rejected for session e9204a24,Security Alert,T095,False,synthetic,synthetic_generated
+BillingSystem,User76 shared document report_330.pdf with team admin,User Action,T019,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of api-gateway completed at 01:31,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 503 from db-05 for /api/items/6211,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 100% exceeds threshold on node-073,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,Invoice 28568 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernCRM,Index audit rebuilt in 0.3736s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,Scheduled restart of auth-service completed at 10:00,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 14.163.254.37,Security Alert,T106,False,synthetic,synthetic_generated
+LegacyCRM,Lead 36855 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+LegacyCRM,log4j 1.3.2 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+BillingSystem,Configuration reloaded for service search-service,System Notification,T064,False,synthetic,synthetic_generated
+ModernCRM,Disk write latency 7553ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,Brute force attack suspected against account User488: 3 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,CPU usage at 100% on host web-14,Resource Usage,T113,False,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 73401,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,Lead 39747 not converted: required field amount missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ThirdPartyAPI,Multiple login failures occurred on user 75743 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 88% exceeds threshold on node-015,Resource Usage,T114,False,synthetic,synthetic_generated
+AnalyticsEngine,New node node-013 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+BillingSystem,Circuit breaker opened for auth-service after 158 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 401 from node-006 for /v1/health/9769,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,User368 uploaded avatar image report_442.pdf,User Action,T016,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User15 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernHR,DELETE /v1/health/2970 -> 408,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,"Legacy endpoint /v1/orders is deprecated, migrate to /v2/orders",Deprecation Warning,T200,False,synthetic,synthetic_generated
+ModernHR,Lead 20348 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernHR,Month-end close blocked: unreconciled entries in batch 56641,Workflow Error,T188,False,synthetic,synthetic_generated
+LegacyCRM,Lead 33649 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+BillingSystem,Document signing flow 1ea0dd2d expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+BillingSystem,Container inventory-service reached memory limit 143Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+AnalyticsEngine,Load balancer saw 302 from web-20 for /v1/users/7363,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica db-05 is 86s behind primary,System Error,T150,False,synthetic,synthetic_generated
+BillingSystem,REST call DELETE /users/9973 finished: code 204,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,User874 shared document report_739.pdf with team billing,User Action,T019,False,synthetic,synthetic_generated
+ThirdPartyAPI,Broken pipe while writing response to 203.138.126.73,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,REST call DELETE /products/92812 finished: code 408,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Multiple login failures occurred on user 76609 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,POST /v1/login/8505 -> 404,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,Payment reconciliation step failed for batch 46657,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Disk write latency 30119ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+ThirdPartyAPI,Lead 64530 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+LegacyCRM,Lead 8736 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+BillingSystem,Throttling applied: CPU quota exceeded for container auth-service,Resource Usage,T134,False,synthetic,synthetic_generated
+AnalyticsEngine,CSRF token mismatch rejected for session 2d1368f3,Security Alert,T095,False,synthetic,synthetic_generated
+BillingSystem,Container notification-service reached memory limit 9Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernCRM,Index sessions rebuilt in 0.2114s,System Notification,T080,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 84% on host web-15,Resource Usage,T113,False,synthetic,synthetic_generated
+AnalyticsEngine,User421 shared document export.xlsx with team admin,User Action,T019,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load balancer saw 500 from node-102 for /api/items/4356,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 8.18.2,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Circuit breaker opened for order-service after 11 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ModernHR,Session started for user User131 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+BillingSystem,stuff happened 42,Unknown,T249,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/login/1398 failed with HTTP 404,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of notification-service completed at 14:44,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,Unauthorized access attempt to /v1/health/9096 from 116.11.1.209,Security Alert,T087,False,synthetic,synthetic_generated
+ModernHR,New node node-063 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,POST /api/login/5902 -> 502,HTTP Status,T042,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 1074 created by User614,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /api/users/9648 failed with HTTP 429,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernCRM,Document signing flow 24bb8796 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+BillingSystem,Network bandwidth saturated on interface eth0 at 94%,Resource Usage,T121,False,synthetic,synthetic_generated
+LegacyCRM,The XML export module is legacy and slated for removal,Deprecation Warning,T216,False,synthetic,synthetic_generated
+ModernHR,User703 shared document Handler.java with team admin,User Action,T019,False,synthetic,synthetic_generated
+ThirdPartyAPI,... 28,Unknown,T245,False,synthetic,synthetic_generated
+ModernHR,Got Service Unavailable (408) from db-01,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Brute force attack suspected against account User996: 98 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+AnalyticsEngine,User User209 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+AnalyticsEngine,Memory usage 100% exceeds threshold on web-06,Resource Usage,T114,False,synthetic,synthetic_generated
+AnalyticsEngine,New node web-19 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 4ab3c590 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,User891 uploaded avatar image report_715.pdf,User Action,T016,False,synthetic,synthetic_generated
+ModernHR,Session started for user User487 on device iPhone,User Action,T008,False,synthetic,synthetic_generated
+BillingSystem,Response status 502 on POST /v1/health/5814 (client 240.215.254.217),HTTP Status,T038,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 90% exceeds threshold on node-078,Resource Usage,T114,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User193 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernCRM,DELETE /v2/users/45 -> 200,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,Memory usage 84% exceeds threshold on node-018,Resource Usage,T114,False,synthetic,synthetic_generated
+ModernCRM,User User779 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ThirdPartyAPI,Broken pipe while writing response to 167.85.19.47,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,Session started for user User631 on device Win11-Chrome,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,Container auth-service reached memory limit 152Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+LegacyCRM,Lead 85408 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+AnalyticsEngine,Replication lag detected: replica web-08 is 51s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ThirdPartyAPI,GET /v1/health/2444 -> 201,HTTP Status,T042,False,synthetic,synthetic_generated
+LegacyCRM,Document signing flow 514b30a9 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ThirdPartyAPI,New node web-10 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+BillingSystem,Broken pipe while writing response to 147.237.120.157,System Error,T168,False,synthetic,synthetic_generated
+LegacyCRM,ETL stage approve produced zero rows unexpectedly,Workflow Error,T180,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /api/users/3324 failed with HTTP 200,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Brute force attack suspected against account User983: 155 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+AnalyticsEngine,Session started for user User317 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/orders/1495 failed with HTTP 201,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Database connection refused: could not connect to orders-db:6379,System Error,T143,False,synthetic,synthetic_generated
+ThirdPartyAPI,User608 shared document report_463.pdf with team admin,User Action,T019,False,synthetic,synthetic_generated
+BillingSystem,Brute force attack suspected against account User367: 101 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v2/orders/7515 failed with HTTP 403,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 35749ms on vol-1986,Resource Usage,T128,False,synthetic,synthetic_generated
+AnalyticsEngine,Load balancer saw 429 from db-05 for /v2/login/9013,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 145.24.250.143,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,Broken pipe while writing response to 36.31.165.106,System Error,T168,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: get_data is deprecated and will be removed in 3.2.9,Deprecation Warning,T210,False,synthetic,synthetic_generated
+BillingSystem,Scheduled restart of search-service completed at 05:39,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,Multiple login failures occurred on user 31516 account,Security Alert,T086,False,synthetic,synthetic_generated
+ThirdPartyAPI,Response status 204 on POST /v1/orders/9386 (client 101.218.198.248),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User26 on device iPhone,User Action,T008,False,synthetic,synthetic_generated
+AnalyticsEngine,User852 shared document export.xlsx with team admin,User Action,T019,False,synthetic,synthetic_generated
+AnalyticsEngine,... 57,Unknown,T245,False,synthetic,synthetic_generated
+LegacyCRM,Lead 51350 not converted: required field customer_id missing,Workflow Error,T192,False,synthetic,synthetic_generated
+AnalyticsEngine,Multiple login failures occurred on user 75972 account,Security Alert,T086,False,synthetic,synthetic_generated
+AnalyticsEngine,CSRF token mismatch rejected for session e2a868e7,Security Alert,T095,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 1.10.8,System Notification,T059,False,synthetic,synthetic_generated
+ModernCRM,Account with ID 65042 created by User20,User Action,T003,False,synthetic,synthetic_generated
+ModernCRM,Scheduled restart of payment-service completed at 15:27,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,Database connection refused: could not connect to postgres-primary:3306,System Error,T143,False,synthetic,synthetic_generated
+AnalyticsEngine,Container auth-service reached memory limit 63Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernHR,OpenSSL 3.12.5 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+BillingSystem,Webhook delivery to /v1/users/2657 failed with HTTP 503,HTTP Status,T054,False,synthetic,synthetic_generated
+LegacyCRM,Payment reconciliation step failed for batch 35544,Workflow Error,T177,False,synthetic,synthetic_generated
+AnalyticsEngine,User User950 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User576 impersonated user User109 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,Lead 3542 not converted: required field date missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ModernCRM,Index sessions rebuilt in 0.5835s,System Notification,T080,False,synthetic,synthetic_generated
+ModernHR,The classic dashboard module is legacy and slated for removal,Deprecation Warning,T216,False,synthetic,synthetic_generated
+ModernHR,Payment reconciliation step failed for batch 76426,Workflow Error,T177,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 504 on POST /api/login/2908 (client 236.206.217.223),HTTP Status,T038,False,synthetic,synthetic_generated
+ThirdPartyAPI,CPU usage at 97% on host db-01,Resource Usage,T113,False,synthetic,synthetic_generated
+ModernCRM,Payment reconciliation step failed for batch 23458,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Credential stuffing detected against /login from 213.204.239.53,Security Alert,T106,False,synthetic,synthetic_generated
+ModernCRM,Response status 408 on POST /v1/users/8065 (client 139.80.45.126),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 59556ms on vol-d206,Resource Usage,T128,False,synthetic,synthetic_generated
+BillingSystem,Scheduled restart of auth-service completed at 05:18,System Notification,T082,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 204 on POST /v1/login/5879 (client 234.152.8.181),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernHR,Memory usage 89% exceeds threshold on node-018,Resource Usage,T114,False,synthetic,synthetic_generated
+ThirdPartyAPI,Invoice 23890 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Scheduled restart of search-service completed at 16:37,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,User User426 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+AnalyticsEngine,User566 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,User User819 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 14115 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Scheduled restart of search-service completed at 03:31,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,Lead 70367 not converted: required field sku missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ThirdPartyAPI,Container notification-service reached memory limit 106Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernHR,Load balancer saw 404 from web-18 for /v1/items/5865,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,Response status 503 on DELETE /v1/items/4094 (client 25.119.27.206),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,DeprecationWarning: parse_cfg is deprecated and will be removed in 1.12.5,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ModernCRM,REST call POST /products/3542 finished: code 204,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Disk write latency 322ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+AnalyticsEngine,Lead 64249 not converted: required field customer_id missing,Workflow Error,T192,False,synthetic,synthetic_generated
+AnalyticsEngine,PUT /v1/orders/6106 -> 503,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,Index audit rebuilt in 0.3249s,System Notification,T080,False,synthetic,synthetic_generated
+BillingSystem,foo bar baz 172,Unknown,T236,False,synthetic,synthetic_generated
+ThirdPartyAPI,CSRF token mismatch rejected for session 56fe4769,Security Alert,T095,False,synthetic,synthetic_generated
+AnalyticsEngine,Month-end close blocked: unreconciled entries in batch 18346,Workflow Error,T188,False,synthetic,synthetic_generated
+AnalyticsEngine,New node web-15 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ThirdPartyAPI,Database connection refused: could not connect to orders-db:5432,System Error,T143,False,synthetic,synthetic_generated
+LegacyCRM,requests 7.7.0 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+BillingSystem,Webhook delivery to /v2/login/4685 failed with HTTP 403,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernHR,Network bandwidth saturated on interface eth0 at 92%,Resource Usage,T121,False,synthetic,synthetic_generated
+ModernCRM,User455 uploaded avatar image Handler.java,User Action,T016,False,synthetic,synthetic_generated
+AnalyticsEngine,Replication lag detected: replica node-075 is 80s behind primary,System Error,T150,False,synthetic,synthetic_generated
+LegacyCRM,requests 6.1.8 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+ModernHR,Directory traversal attempt blocked: /v1/users/8086../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernHR,Brute force attack suspected against account User350: 55 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,Unauthorized access attempt to /api/health/474 from 105.163.60.234,Security Alert,T087,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of inventory-service completed at 00:13,System Notification,T082,False,synthetic,synthetic_generated
+BillingSystem,Configuration reloaded for service api-gateway,System Notification,T064,False,synthetic,synthetic_generated
+BillingSystem,Admin User706 impersonated user User62 for support,User Action,T028,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session 3ef7839f,Security Alert,T095,False,synthetic,synthetic_generated
+LegacyCRM,Legacy storage driver ext3 will be dropped in the next major version,Deprecation Warning,T209,True,synthetic,synthetic_generated
+AnalyticsEngine,Response status 503 on PUT /v2/orders/4346 (client 54.64.178.18),HTTP Status,T038,False,synthetic,synthetic_generated
+BillingSystem,Unauthorized access attempt to /v2/health/2773 from 16.158.247.84,Security Alert,T087,False,synthetic,synthetic_generated
+ThirdPartyAPI,Admin User84 impersonated user User47 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,REST call PUT /orders/84478 finished: code 403,HTTP Status,T049,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 403 on PUT /v2/login/1965 (client 24.41.207.176),HTTP Status,T038,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got Forbidden (204) from web-02,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,foo bar baz 14,Unknown,T236,False,synthetic,synthetic_generated
+ModernCRM,Network bandwidth saturated on interface eth0 at 90%,Resource Usage,T121,False,synthetic,synthetic_generated
+BillingSystem,Disk write latency 548ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,New node db-02 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Container notification-service reached memory limit 194Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+BillingSystem,System updated to version 6.5.4,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 89039 created by User666,User Action,T003,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session 2c94df5a,Security Alert,T095,False,synthetic,synthetic_generated
+ModernHR,Load balancer saw 301 from web-09 for /api/users/6305,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,New node db-05 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+ModernHR,Memory usage 92% exceeds threshold on node-101,Resource Usage,T114,False,synthetic,synthetic_generated
+AnalyticsEngine,GET /v2/orders/6148 -> 504,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernCRM,User393 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 48576 created by User900,User Action,T003,False,synthetic,synthetic_generated
+AnalyticsEngine,Month-end close blocked: unreconciled entries in batch 44992,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 404 from node-025 for /v1/users/9340,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernHR,GET /api/orders/2612 -> 201,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernHR,User User775 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 66612 created by User781,User Action,T003,False,synthetic,synthetic_generated
+ThirdPartyAPI,CPU usage at 86% on host node-047,Resource Usage,T113,False,synthetic,synthetic_generated
+BillingSystem,Got Forbidden (201) from web-13,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernCRM,Credential stuffing detected against /login from 70.221.201.124,Security Alert,T106,False,synthetic,synthetic_generated
+ModernHR,Circuit breaker opened for search-service after 157 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ThirdPartyAPI,Disk write latency 54325ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+AnalyticsEngine,Month-end close blocked: unreconciled entries in batch 92132,Workflow Error,T188,False,synthetic,synthetic_generated
+AnalyticsEngine,System updated to version 9.2.4,System Notification,T059,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica node-026 is 26s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernHR,Account with ID 17483 created by User132,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,Admin User885 impersonated user User631 for support,User Action,T028,False,synthetic,synthetic_generated
+ModernCRM,Index orders rebuilt in 0.3294s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,User283 uploaded avatar image Handler.java,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,Scheduled restart of search-service completed at 11:28,System Notification,T082,False,synthetic,synthetic_generated
+ModernHR,System updated to version 4.16.4,System Notification,T059,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 60177 created by User124,User Action,T003,False,synthetic,synthetic_generated
+ModernCRM,Index audit rebuilt in 0.4578s,System Notification,T080,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 120.59.118.93,System Error,T168,False,synthetic,synthetic_generated
+ThirdPartyAPI,Process postgres exited with signal SIGSEGV,System Error,T156,False,synthetic,synthetic_generated
+ModernCRM,Unauthorized access attempt to /v2/orders/8742 from 156.83.103.151,Security Alert,T087,False,synthetic,synthetic_generated
+ModernCRM,User544 shared document export.xlsx with team admin,User Action,T019,False,synthetic,synthetic_generated
+AnalyticsEngine,CSRF token mismatch rejected for session 3d7a774e,Security Alert,T095,False,synthetic,synthetic_generated
+ThirdPartyAPI,User250 shared document report_806.pdf with team admin,User Action,T019,False,synthetic,synthetic_generated
+BillingSystem,Broken pipe while writing response to 210.71.120.116,System Error,T168,False,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 3518,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernCRM,User554 shared document report_818.pdf with team admin,User Action,T019,False,synthetic,synthetic_generated
+BillingSystem,Configuration reloaded for service report-service,System Notification,T064,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed to mount volume /data: no such device,System Error,T152,True,synthetic,synthetic_generated
+ModernCRM,CSRF token mismatch rejected for session 610114f4,Security Alert,T095,False,synthetic,synthetic_generated
+ModernHR,Month-end close blocked: unreconciled entries in batch 77382,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,Document signing flow bf817a17 expired before completion,Workflow Error,T184,False,synthetic,synthetic_generated
+ModernHR,User910 shared document Handler.java with team billing,User Action,T019,False,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 49940,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernHR,Brute force attack suspected against account User552: 9 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernHR,Payment reconciliation step failed for batch 81244,Workflow Error,T177,False,synthetic,synthetic_generated
+ModernHR,Circuit breaker opened for search-service after 46 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ThirdPartyAPI,Invoice 9019 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Throttling applied: CPU quota exceeded for container api-gateway,Resource Usage,T134,False,synthetic,synthetic_generated
+ModernHR,Index sessions rebuilt in 0.2401s,System Notification,T080,False,synthetic,synthetic_generated
+ModernHR,Multiple login failures occurred on user 54690 account,Security Alert,T086,False,synthetic,synthetic_generated
+ModernCRM,TBD 2767ec01,Unknown,T251,False,synthetic,synthetic_generated
+BillingSystem,REST call DELETE /payments/58292 finished: code 401,HTTP Status,T049,False,synthetic,synthetic_generated
+ThirdPartyAPI,Account with ID 70163 created by User894,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,Load balancer saw 400 from db-03 for /v1/users/350,HTTP Status,T050,False,synthetic,synthetic_generated
+BillingSystem,User71 uploaded avatar image Handler.java,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,Response status 408 on PUT /api/orders/1057 (client 51.232.166.114),HTTP Status,T038,False,synthetic,synthetic_generated
+ThirdPartyAPI,Legacy storage driver aufs will be dropped in the next major version,Deprecation Warning,T209,True,synthetic,synthetic_generated
+AnalyticsEngine,Brute force attack suspected against account User906: 176 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernHR,REST call DELETE /payments/8055 finished: code 200,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/orders/3111 failed with HTTP 302,HTTP Status,T054,False,synthetic,synthetic_generated
+BillingSystem,Got Forbidden (429) from db-05,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernCRM,GET /v1/orders/1772 -> 429,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,User642 uploaded avatar image data_7995.csv,User Action,T016,False,synthetic,synthetic_generated
+BillingSystem,Admin User255 impersonated user User986 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User468 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+ModernCRM,PUT /v1/items/2248 -> 401,HTTP Status,T042,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load balancer saw 401 from node-021 for /v1/orders/9005,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,REST call POST /reports/58464 finished: code 500,HTTP Status,T049,False,synthetic,synthetic_generated
+AnalyticsEngine,Load balancer saw 301 from db-04 for /v2/health/520,HTTP Status,T050,False,synthetic,synthetic_generated
+ThirdPartyAPI,DeprecationWarning: get_data is deprecated and will be removed in 6.5.4,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ModernCRM,Directory traversal attempt blocked: /v1/orders/6042../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got OK (201) from web-01,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernCRM,Response status 201 on POST /v1/users/4367 (client 137.209.203.235),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Response status 408 on POST /v1/login/8174 (client 106.226.141.123),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,stuff happened 190,Unknown,T249,False,synthetic,synthetic_generated
+ThirdPartyAPI,CPU usage at 81% on host web-10,Resource Usage,T113,False,synthetic,synthetic_generated
+AnalyticsEngine,Webhook delivery to /api/orders/6875 failed with HTTP 302,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernCRM,Admin User305 impersonated user User465 for support,User Action,T028,False,synthetic,synthetic_generated
+AnalyticsEngine,Session started for user User562 on device iPhone,User Action,T008,False,synthetic,synthetic_generated
+ThirdPartyAPI,debug: x=128 y=128,Unknown,T230,False,synthetic,synthetic_generated
+BillingSystem,Directory traversal attempt blocked: /api/health/4082../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 67.220.58.150,System Error,T168,False,synthetic,synthetic_generated
+BillingSystem,Got Forbidden (429) from web-09,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernHR,Webhook delivery to /v1/orders/9962 failed with HTTP 504,HTTP Status,T054,False,synthetic,synthetic_generated
+ThirdPartyAPI,debug: x=51 y=51,Unknown,T230,False,synthetic,synthetic_generated
+ThirdPartyAPI,Database connection refused: could not connect to postgres-primary:5432,System Error,T143,False,synthetic,synthetic_generated
+BillingSystem,Directory traversal attempt blocked: /v2/orders/3928../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernHR,Broken pipe while writing response to 246.219.93.232,System Error,T168,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed to mount volume vol-0b3e: no such device,System Error,T152,True,synthetic,synthetic_generated
+AnalyticsEngine,Container auth-service reached memory limit 195Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+ModernHR,Disk write latency 50963ms on vol-7462,Resource Usage,T128,False,synthetic,synthetic_generated
+AnalyticsEngine,REST call PUT /orders/57418 finished: code 502,HTTP Status,T049,False,synthetic,synthetic_generated
+ModernCRM,Got Bad Gateway (408) from db-02,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got Internal Server Error (408) from node-061,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernHR,System updated to version 3.18.2,System Notification,T059,False,synthetic,synthetic_generated
+ModernHR,Database connection refused: could not connect to redis-cache:3306,System Error,T143,False,synthetic,synthetic_generated
+ThirdPartyAPI,Lead 27222 not converted: required field customer_id missing,Workflow Error,T192,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v2/health/7240 failed with HTTP 201,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Directory traversal attempt blocked: /api/health/6245../../etc/passwd,Security Alert,T101,False,synthetic,synthetic_generated
+ModernCRM,Webhook delivery to /api/health/6634 failed with HTTP 502,HTTP Status,T054,False,synthetic,synthetic_generated
+AnalyticsEngine,Payment reconciliation step failed for batch 31763,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Month-end close blocked: unreconciled entries in batch 4015,Workflow Error,T188,False,synthetic,synthetic_generated
+AnalyticsEngine,Disk write latency 33313ms on /data,Resource Usage,T128,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session 56a04943,Security Alert,T095,False,synthetic,synthetic_generated
+ModernCRM,Configuration reloaded for service inventory-service,System Notification,T064,False,synthetic,synthetic_generated
+AnalyticsEngine,Index audit rebuilt in 0.0926s,System Notification,T080,False,synthetic,synthetic_generated
+ModernCRM,Failed to mount volume vol-4630: no such device,System Error,T152,True,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 45713,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernCRM,requests 3.4.3 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+AnalyticsEngine,Memory usage 99% exceeds threshold on web-06,Resource Usage,T114,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User371 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+AnalyticsEngine,Network bandwidth saturated on interface eth0 at 97%,Resource Usage,T121,False,synthetic,synthetic_generated
+BillingSystem,User User484 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+BillingSystem,REST call POST /reports/38247 finished: code 403,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,New node db-03 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+BillingSystem,CSRF token mismatch rejected for session 055fd8d1,Security Alert,T095,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica node-067 is 54s behind primary,System Error,T150,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 17770 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernCRM,Failed to mount volume vol-f89c: no such device,System Error,T152,True,synthetic,synthetic_generated
+ModernHR,Invoice 16775 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ThirdPartyAPI,Broken pipe while writing response to 213.136.16.234,System Error,T168,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got Forbidden (401) from web-19,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of order-service completed at 08:57,System Notification,T082,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Not Found (500) from node-107,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User622 impersonated user User148 for support,User Action,T028,False,synthetic,synthetic_generated
+ThirdPartyAPI,"Legacy endpoint /v1/users is deprecated, migrate to /v2/users",Deprecation Warning,T200,False,synthetic,synthetic_generated
+BillingSystem,... 114,Unknown,T245,False,synthetic,synthetic_generated
+ModernCRM,User740 uploaded avatar image report_420.pdf,User Action,T016,False,synthetic,synthetic_generated
+AnalyticsEngine,Disk write latency 33038ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+AnalyticsEngine,Account with ID 60470 created by User4,User Action,T003,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica db-02 is 164s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ModernHR,Got Bad Gateway (301) from db-02,HTTP Status,T046,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 80818 created by User204,User Action,T003,False,synthetic,synthetic_generated
+ModernHR,Got Internal Server Error (201) from node-067,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Disk write latency 6844ms on vol-7f14,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,Network bandwidth saturated on interface eth0 at 99%,Resource Usage,T121,False,synthetic,synthetic_generated
+AnalyticsEngine,Response status 503 on GET /api/login/2431 (client 24.183.64.248),HTTP Status,T038,False,synthetic,synthetic_generated
+ModernCRM,Index customers rebuilt in 0.3232s,System Notification,T080,False,synthetic,synthetic_generated
+ModernHR,... 121,Unknown,T245,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 97973 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+BillingSystem,... 58,Unknown,T245,False,synthetic,synthetic_generated
+BillingSystem,TBD d568192f,Unknown,T251,False,synthetic,synthetic_generated
+ModernCRM,Multiple login failures occurred on user 22707 account,Security Alert,T086,False,synthetic,synthetic_generated
+ModernCRM,Credential stuffing detected against /login from 210.245.204.124,Security Alert,T106,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User231 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: fetchAll is deprecated and will be removed in 5.5.3,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ThirdPartyAPI,Network bandwidth saturated on interface eth0 at 95%,Resource Usage,T121,False,synthetic,synthetic_generated
+AnalyticsEngine,REST call POST /payments/81375 finished: code 502,HTTP Status,T049,False,synthetic,synthetic_generated
+BillingSystem,Replication lag detected: replica node-119 is 186s behind primary,System Error,T150,False,synthetic,synthetic_generated
+AnalyticsEngine,Admin User752 impersonated user User882 for support,User Action,T028,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 50811 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+LegacyCRM,Invoice 37007 generation failed: missing customer record,Workflow Error,T170,False,synthetic,synthetic_generated
+ModernHR,GET /api/users/5385 -> 400,HTTP Status,T042,False,synthetic,synthetic_generated
+BillingSystem,test message please ignore 164,Unknown,T235,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: parse_cfg is deprecated and will be removed in 1.6.9,Deprecation Warning,T210,False,synthetic,synthetic_generated
+BillingSystem,Got OK (503) from web-14,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernHR,debug: x=36 y=36,Unknown,T230,False,synthetic,synthetic_generated
+ModernHR,Scheduled restart of inventory-service completed at 02:19,System Notification,T082,False,synthetic,synthetic_generated
+ModernCRM,Index customers rebuilt in 0.1538s,System Notification,T080,False,synthetic,synthetic_generated
+ThirdPartyAPI,Network bandwidth saturated on interface eth0 at 83%,Resource Usage,T121,False,synthetic,synthetic_generated
+ModernCRM,Got Not Found (404) from web-05,HTTP Status,T046,False,synthetic,synthetic_generated
+ModernHR,Process python3 exited with signal SIGSEGV,System Error,T156,False,synthetic,synthetic_generated
+ModernCRM,User832 shared document data_2132.csv with team viewer,User Action,T019,False,synthetic,synthetic_generated
+ModernCRM,Credential stuffing detected against /login from 196.98.110.219,Security Alert,T106,False,synthetic,synthetic_generated
+AnalyticsEngine,Brute force attack suspected against account User689: 33 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+LegacyCRM,Month-end close blocked: unreconciled entries in batch 15031,Workflow Error,T188,False,synthetic,synthetic_generated
+BillingSystem,CPU usage at 82% on host node-037,Resource Usage,T113,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v2/orders/4026 failed with HTTP 404,HTTP Status,T054,False,synthetic,synthetic_generated
+BillingSystem,Admin User999 impersonated user User409 for support,User Action,T028,False,synthetic,synthetic_generated
+BillingSystem,Session started for user User798 on device macOS-Safari,User Action,T008,False,synthetic,synthetic_generated
+AnalyticsEngine,Got Bad Gateway (200) from web-08,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,Scheduled restart of auth-service completed at 13:36,System Notification,T082,False,synthetic,synthetic_generated
+AnalyticsEngine,Credential stuffing detected against /login from 109.46.156.64,Security Alert,T106,False,synthetic,synthetic_generated
+ThirdPartyAPI,Got Forbidden (401) from db-03,HTTP Status,T046,False,synthetic,synthetic_generated
+AnalyticsEngine,Payment reconciliation step failed for batch 93634,Workflow Error,T177,False,synthetic,synthetic_generated
+LegacyCRM,Obsolete header X-OldMapper ignored; use standard header,Deprecation Warning,T219,False,synthetic,synthetic_generated
+ModernHR,Database connection refused: could not connect to orders-db:3306,System Error,T143,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 51.174.249.181,System Error,T168,False,synthetic,synthetic_generated
+AnalyticsEngine,Spring 6.19.7 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+BillingSystem,Admin User274 impersonated user User461 for support,User Action,T028,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 201 from db-04 for /api/login/854,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Admin User633 impersonated user User655 for support,User Action,T028,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 2.7.7,System Notification,T059,False,synthetic,synthetic_generated
+ThirdPartyAPI,New node node-081 joined the cluster,System Notification,T075,False,synthetic,synthetic_generated
+AnalyticsEngine,Broken pipe while writing response to 192.227.55.48,System Error,T168,False,synthetic,synthetic_generated
+ModernHR,System updated to version 3.15.6,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Brute force attack suspected against account User280: 64 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+LegacyCRM,DeprecationWarning: get_data is deprecated and will be removed in 9.8.7,Deprecation Warning,T210,False,synthetic,synthetic_generated
+ModernHR,PUT /v1/orders/2141 -> 403,HTTP Status,T042,False,synthetic,synthetic_generated
+BillingSystem,Disk write latency 50190ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 137.41.205.132,System Error,T168,False,synthetic,synthetic_generated
+ModernCRM,foo bar baz 17,Unknown,T236,False,synthetic,synthetic_generated
+BillingSystem,Payment reconciliation step failed for batch 93069,Workflow Error,T177,False,synthetic,synthetic_generated
+BillingSystem,Scheduled restart of search-service completed at 18:15,System Notification,T082,False,synthetic,synthetic_generated
+ModernCRM,Broken pipe while writing response to 86.163.18.189,System Error,T168,False,synthetic,synthetic_generated
+ModernCRM,Month-end close blocked: unreconciled entries in batch 2264,Workflow Error,T188,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 5.5.0,System Notification,T059,False,synthetic,synthetic_generated
+ModernCRM,Index sessions rebuilt in 0.7683s,System Notification,T080,False,synthetic,synthetic_generated
+BillingSystem,PUT /api/orders/8981 -> 403,HTTP Status,T042,False,synthetic,synthetic_generated
+AnalyticsEngine,test message please ignore 176,Unknown,T235,False,synthetic,synthetic_generated
+BillingSystem,POST /api/health/314 -> 301,HTTP Status,T042,False,synthetic,synthetic_generated
+ModernCRM,System updated to version 5.18.4,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Configuration reloaded for service payment-service,System Notification,T064,False,synthetic,synthetic_generated
+ModernHR,Index sessions rebuilt in 0.3885s,System Notification,T080,False,synthetic,synthetic_generated
+AnalyticsEngine,CSRF token mismatch rejected for session cf3a9723,Security Alert,T095,False,synthetic,synthetic_generated
+ModernCRM,Month-end close blocked: unreconciled entries in batch 32056,Workflow Error,T188,False,synthetic,synthetic_generated
+ModernHR,Replication lag detected: replica db-05 is 122s behind primary,System Error,T150,False,synthetic,synthetic_generated
+BillingSystem,User544 uploaded avatar image report_580.pdf,User Action,T016,False,synthetic,synthetic_generated
+AnalyticsEngine,Container auth-service reached memory limit 14Mi,Resource Usage,T125,False,synthetic,synthetic_generated
+BillingSystem,Got Not Found (301) from db-05,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica web-11 is 37s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 6.2.2,System Notification,T059,False,synthetic,synthetic_generated
+ThirdPartyAPI,Disk write latency 36275ms on /dev/sdb1,Resource Usage,T128,False,synthetic,synthetic_generated
+ThirdPartyAPI,Unauthorized access attempt to /v2/items/9604 from 173.26.64.196,Security Alert,T087,False,synthetic,synthetic_generated
+BillingSystem,Got Bad Gateway (408) from db-05,HTTP Status,T046,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook delivery to /v1/items/9729 failed with HTTP 404,HTTP Status,T054,False,synthetic,synthetic_generated
+ModernCRM,Network bandwidth saturated on interface eth0 at 87%,Resource Usage,T121,False,synthetic,synthetic_generated
+AnalyticsEngine,Obsolete header X-BasicAuthFilter ignored; use standard header,Deprecation Warning,T219,False,synthetic,synthetic_generated
+BillingSystem,Account with ID 71686 created by User774,User Action,T003,False,synthetic,synthetic_generated
+ThirdPartyAPI,Replication lag detected: replica web-03 is 43s behind primary,System Error,T150,False,synthetic,synthetic_generated
+ThirdPartyAPI,User180 uploaded avatar image export.xlsx,User Action,T016,False,synthetic,synthetic_generated
+ModernCRM,debug: x=62 y=62,Unknown,T230,False,synthetic,synthetic_generated
+ModernHR,User User641 enabled two-factor authentication,User Action,T015,False,synthetic,synthetic_generated
+BillingSystem,Load balancer saw 200 from web-03 for /v1/orders/1659,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernCRM,Spring 7.20.6 is end-of-life; upgrade to the latest release,Deprecation Warning,T213,False,synthetic,synthetic_generated
+ModernCRM,Circuit breaker opened for payment-service after 35 consecutive failures,System Error,T153,True,synthetic,synthetic_generated
+ModernCRM,test message please ignore 39,Unknown,T235,False,synthetic,synthetic_generated
+ThirdPartyAPI,System updated to version 9.2.8,System Notification,T059,False,synthetic,synthetic_generated
+AnalyticsEngine,Throttling applied: CPU quota exceeded for container notification-service,Resource Usage,T134,False,synthetic,synthetic_generated
+BillingSystem,Brute force attack suspected against account User17: 179 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+BillingSystem,Admin User272 impersonated user User667 for support,User Action,T028,False,synthetic,synthetic_generated
+ModernCRM,Load balancer saw 504 from db-05 for /v1/users/5255,HTTP Status,T050,False,synthetic,synthetic_generated
+ModernHR,Session started for user User468 on device Pixel-7,User Action,T008,False,synthetic,synthetic_generated
+ModernCRM,Brute force attack suspected against account User84: 168 failed attempts,Security Alert,T089,False,synthetic,synthetic_generated
+ModernCRM,Network bandwidth saturated on interface eth0 at 84%,Resource Usage,T121,False,synthetic,synthetic_generated
+BillingSystem,stuff happened 144,Unknown,T249,False,synthetic,synthetic_generated
+AnalyticsEngine,CPU usage at 89% on host db-01,Resource Usage,T113,False,synthetic,synthetic_generated
+AnalyticsEngine,Process worker exited with signal SIGSEGV,System Error,T156,False,synthetic,synthetic_generated

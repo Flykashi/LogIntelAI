@@ -1,0 +1,47 @@
+log_message,true,pred,method
+Customer 99848 placed order 3796 via mobile app,User Action,Workflow Error,ml
+Customer 98853 placed order 5649 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process python3 pid 80370,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process python3 pid 71466,System Error,Resource Usage,ml
+Customer 49311 placed order 4395 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process nginx pid 45770,System Error,Resource Usage,ml
+Customer 89452 placed order 3930 via mobile app,User Action,Workflow Error,ml
+Customer 50941 placed order 6186 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process postgres pid 54592,System Error,Resource Usage,ml
+Customer 74048 placed order 6092 via mobile app,User Action,Workflow Error,ml
+Customer 13739 placed order 3946 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process nginx pid 17705,System Error,Resource Usage,ml
+Customer 40893 placed order 8171 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process java pid 18351,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process nginx pid 73689,System Error,Resource Usage,ml
+Customer 86097 placed order 6789 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process java pid 17567,System Error,Resource Usage,ml
+Customer 71329 placed order 2124 via mobile app,User Action,Workflow Error,ml
+Customer 34681 placed order 7994 via mobile app,User Action,Workflow Error,ml
+Customer 19320 placed order 842 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process postgres pid 4136,System Error,Resource Usage,ml
+Customer 18781 placed order 6467 via mobile app,User Action,Workflow Error,ml
+Customer 66771 placed order 4565 via mobile app,User Action,Workflow Error,ml
+Customer 77983 placed order 2631 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process postgres pid 31115,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process java pid 97829,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process python3 pid 97133,System Error,Resource Usage,ml
+Customer 62385 placed order 1333 via mobile app,User Action,Workflow Error,ml
+Customer 86841 placed order 1722 via mobile app,User Action,Workflow Error,ml
+File Handler.java uploaded successfully by user User979,System Notification,User Action,ml
+Customer 49629 placed order 8950 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process python3 pid 60515,System Error,Resource Usage,ml
+Customer 81694 placed order 6786 via mobile app,User Action,Workflow Error,ml
+Customer 84283 placed order 7706 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process postgres pid 38917,System Error,Resource Usage,ml
+File Handler.java uploaded successfully by user User479,System Notification,User Action,ml
+Segmentation fault (core dumped) in process postgres pid 67194,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process java pid 95657,System Error,Resource Usage,ml
+File Handler.java uploaded successfully by user User342,System Notification,User Action,ml
+Customer 52717 placed order 328 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process java pid 45146,System Error,Resource Usage,ml
+Segmentation fault (core dumped) in process python3 pid 16832,System Error,Resource Usage,ml
+File Handler.java uploaded successfully by user User788,System Notification,User Action,ml
+Segmentation fault (core dumped) in process postgres pid 89356,System Error,Resource Usage,ml
+Customer 80964 placed order 3726 via mobile app,User Action,Workflow Error,ml
+Segmentation fault (core dumped) in process java pid 11683,System Error,Resource Usage,ml

@@ -1,0 +1,10 @@
+,User Action,HTTP Status,System Notification,Security Alert,Resource Usage,System Error,Workflow Error,Deprecation Warning,Unknown
+User Action,119,0,0,0,0,0,22,0,0
+HTTP Status,0,147,0,0,0,0,0,0,0
+System Notification,4,0,45,0,0,0,0,0,0
+Security Alert,0,0,0,37,0,0,0,0,0
+Resource Usage,0,0,0,0,62,0,0,0,0
+System Error,0,0,0,0,20,0,0,0,0
+Workflow Error,0,0,0,0,0,0,58,0,0
+Deprecation Warning,0,0,0,0,0,0,0,2,0
+Unknown,0,0,0,0,0,0,0,0,16

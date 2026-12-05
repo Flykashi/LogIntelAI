@@ -1,0 +1,904 @@
+source,log_message,target_label,template_id,rare_template,provenance,label_review_status
+AnalyticsEngine,User546 granted role billing to user User678,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,User610 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernHR,Privilege escalation attempt by User128 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.report-service.handler.process(export.xlsx:100),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,Failed SSH login for root from 141.22.35.193,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,Customer 99848 placed order 3796 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (204) calling auth-service at /api/users/8284,HTTP Status,T043,False,synthetic,synthetic_generated
+ThirdPartyAPI,Gateway timeout (429) calling notification-service at /v1/health/6860,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User533,System Notification,T061,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.search-service.handler.process(export.xlsx:16),System Error,T142,False,synthetic,synthetic_generated
+ModernHR,User552 deleted record 98978 from table sessions,User Action,T009,False,synthetic,synthetic_generated
+BillingSystem,Available memory dropped to 101MB on node-101,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load average 184.184 on node-027,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,Probe /healthz on db-01 -> HTTP 502,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 87% on web-04,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for web-06, valid until 2027-03-09",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,Plaintext password storage is deprecated; migrate to hashed credentials,Deprecation Warning,T217,False,synthetic,synthetic_generated
+ModernHR,Inventory reservation for order 60198 failed: item 572 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.report-service.handler.process(Handler.java:43),System Error,T142,False,synthetic,synthetic_generated
+ModernHR,Failed to bind to port 5432: address already in use,System Error,T158,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for db-03, valid until 2027-09-17",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,User241 deleted record 36614 from table customers,User Action,T009,False,synthetic,synthetic_generated
+BillingSystem,Request to /v2/items/9976 completed with RCODE 200 len: 5167 time: 0.6661,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (503) calling search-service at /api/orders/8056,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,Cron job nightly-etl scheduled for 00:30,System Notification,T078,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on db-04 -> HTTP 500,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,User User245 accepted terms of service v5.15.3,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,System reboot initiated by user User700,System Notification,T061,False,synthetic,synthetic_generated
+ModernHR,Malware signature 576ff264 found in uploaded file export.xlsx,Security Alert,T093,False,synthetic,synthetic_generated
+ThirdPartyAPI,User419 searched for 'queue_a' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernCRM,Load average 21.21 on db-05,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernHR,Cron job invoice-run scheduled for 13:11,System Notification,T078,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 70/70 connections in use for postgres-primary,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernCRM,Privilege escalation attempt by User197 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+AnalyticsEngine,Inode usage 86% on volume /dev/sdb1,Resource Usage,T123,False,synthetic,synthetic_generated
+ThirdPartyAPI,Cron job invoice-run scheduled for 00:01,System Notification,T078,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (400) calling notification-service at /api/users/7446,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernHR,77758 5507,Unknown,T252,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on web-01,System Error,T145,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on web-06 -> HTTP 302,HTTP Status,T048,False,synthetic,synthetic_generated
+ThirdPartyAPI,Subscription renewal 65847 failed during validate,Workflow Error,T187,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.order-service.handler.process(Handler.java:88),System Error,T142,False,synthetic,synthetic_generated
+BillingSystem,Kernel panic - not syncing: fatal exception on db-01,System Error,T145,False,synthetic,synthetic_generated
+AnalyticsEngine,Access log: 106.142.201.143 DELETE /api/login/9161 404 bytes=8025,HTTP Status,T047,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on node-074 -> HTTP 429,HTTP Status,T048,False,synthetic,synthetic_generated
+BillingSystem,Probe /healthz on web-10 -> HTTP 503,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 81% on db-02,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Available memory dropped to 109MB on db-02,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,User246 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernCRM,Customer 98853 placed order 5649 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on node-115 -> HTTP 404,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Log rotation completed for node-023,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,User659 deleted record 57179 from table sessions,User Action,T009,False,synthetic,synthetic_generated
+ThirdPartyAPI,Subscription renewal 48498 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+LegacyCRM,Support for requests 7.8.0 ends on 2027-09-08,Deprecation Warning,T221,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 207.16.146.90 ""PUT /v1/items/2759"" 400 4894 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Privilege escalation attempt by User505 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+AnalyticsEngine,Legacy XML export will be phased out in 4.1.4,Deprecation Warning,T224,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 16247 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,Request to /v1/users/949 completed with RCODE 301 len: 1512 time: 0.9246,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (201) calling search-service at /v1/orders/1682,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,System reboot initiated by user User792,System Notification,T061,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User985,System Notification,T061,False,synthetic,synthetic_generated
+ThirdPartyAPI,Data pipeline job nightly-etl failed at stage validate,Workflow Error,T175,False,synthetic,synthetic_generated
+ThirdPartyAPI,"TLS certificate renewed for db-04, valid until 2027-12-20",System Notification,T066,False,synthetic,synthetic_generated
+BillingSystem,User User928 accepted terms of service v2.0.4,User Action,T024,False,synthetic,synthetic_generated
+BillingSystem,Kernel panic - not syncing: fatal exception on node-071,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,User349 granted role viewer to user User902,User Action,T011,False,synthetic,synthetic_generated
+BillingSystem,File export.xlsx uploaded successfully by user User112,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 12/12 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 37/37 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernCRM,blah blah 67,Unknown,T246,False,synthetic,synthetic_generated
+ModernHR,User450 searched for 'laptop' in catalog,User Action,T013,False,synthetic,synthetic_generated
+AnalyticsEngine,Segmentation fault (core dumped) in process python3 pid 80370,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,Cron job sync-crm scheduled for 04:27,System Notification,T078,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 27687 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User896 accepted terms of service v6.17.1,User Action,T024,False,synthetic,synthetic_generated
+AnalyticsEngine,"TLS certificate renewed for node-097, valid until 2027-04-11",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User469 accepted terms of service v2.3.7,User Action,T024,False,synthetic,synthetic_generated
+ThirdPartyAPI,Connection pool exhausted: 111/111 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+BillingSystem,Leave request 69679 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+AnalyticsEngine,User231 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernHR,User843 granted role billing to user User109,User Action,T011,False,synthetic,synthetic_generated
+ModernHR,Access log: 194.87.247.199 DELETE /v1/health/9615 503 bytes=548,HTTP Status,T047,False,synthetic,synthetic_generated
+ThirdPartyAPI,Garbage collection overhead 86% in auth-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,Swap usage high: 99% on db-04,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Available memory dropped to 15MB on db-04,Resource Usage,T127,False,synthetic,synthetic_generated
+AnalyticsEngine,Subscription renewal 55753 failed during transform,Workflow Error,T187,False,synthetic,synthetic_generated
+BillingSystem,Segmentation fault (core dumped) in process python3 pid 71466,System Error,T144,False,synthetic,synthetic_generated
+ModernHR,Kernel panic - not syncing: fatal exception on node-075,System Error,T145,False,synthetic,synthetic_generated
+AnalyticsEngine,TLS handshake failed with notification-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+ModernHR,Access log: 254.79.148.89 DELETE /v1/users/1952 500 bytes=3864,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Load average 117.117 on node-080,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernHR,"Unsigned binary postgres executed on web-19, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ThirdPartyAPI,Customer 49311 placed order 4395 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 39.89.7.124 ""GET /v2/health/1407"" 201 2421 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Inode usage 93% on volume vol-9a0b,Resource Usage,T123,False,synthetic,synthetic_generated
+ThirdPartyAPI,User641 saved draft data_4962.csv,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (403) calling payment-service at /v1/health/1753,HTTP Status,T043,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 168.53.177.206 PUT /v2/login/1747 204 bytes=7080,HTTP Status,T047,False,synthetic,synthetic_generated
+BillingSystem,Connection pool exhausted: 187/187 connections in use for orders-db,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernCRM,User662 granted role billing to user User459,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,Segmentation fault (core dumped) in process nginx pid 45770,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,Request to /v1/users/7827 completed with RCODE 201 len: 3851 time: 0.3831,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for node-117, valid until 2027-06-02",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 89.247.209.71 POST /v1/users/7451 504 bytes=6718,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernHR,User881 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,Gateway timeout (200) calling order-service at /v2/health/9656,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 80% in notification-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.order-service.handler.process(Handler.java:18),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,Audit: secret key accessed by User975 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+LegacyCRM,Legacy classic dashboard will be phased out in 1.10.7,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ModernCRM,Available memory dropped to 117MB on node-082,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernHR,Customer 89452 placed order 3930 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed SSH login for root from 105.95.206.128,Security Alert,T098,False,synthetic,synthetic_generated
+ThirdPartyAPI,Hello world from payment-service,Unknown,T232,False,synthetic,synthetic_generated
+AnalyticsEngine,File report_273.pdf uploaded successfully by user User717,System Notification,T062,False,synthetic,synthetic_generated
+ThirdPartyAPI,File data_6564.csv uploaded successfully by user User375,System Notification,T062,False,synthetic,synthetic_generated
+LegacyCRM,Data export invoice-run failed validation at stage transform,Workflow Error,T191,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (504) calling report-service at /v1/health/8329,HTTP Status,T043,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow c1a96b3b exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+LegacyCRM,Data export sync-crm failed validation at stage transform,Workflow Error,T191,False,synthetic,synthetic_generated
+ModernCRM,User482 searched for 'invoice' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,Inode usage 84% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernCRM,Customer 50941 placed order 6186 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,Connection pool exhausted: 97/97 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+BillingSystem,Inode usage 84% on volume vol-1e03,Resource Usage,T123,False,synthetic,synthetic_generated
+BillingSystem,Access log: 158.179.176.181 GET /api/health/87 502 bytes=1592,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernHR,Failed to bind to port 6379: address already in use,System Error,T158,False,synthetic,synthetic_generated
+ThirdPartyAPI,Log rotation completed for node-005,System Notification,T071,False,synthetic,synthetic_generated
+ModernCRM,File data_2439.csv uploaded successfully by user User956,System Notification,T062,False,synthetic,synthetic_generated
+BillingSystem,Request to /v2/health/12 completed with RCODE 401 len: 3414 time: 0.9957,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 204.137.102.56 ""DELETE /api/health/4400"" 400 4746 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernCRM,Swap usage high: 91% on web-11,Resource Usage,T118,False,synthetic,synthetic_generated
+ThirdPartyAPI,Webhook workflow 539cbe4f exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernCRM,Audit: secret key accessed by User733 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+BillingSystem,Customer 5288 placed order 6170 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Inode usage 98% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (500) calling payment-service at /v1/users/1697,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,User390 deleted record 63518 from table orders,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,Request to /api/health/1277 completed with RCODE 204 len: 9826 time: 0.2262,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process postgres pid 54592,System Error,T144,False,synthetic,synthetic_generated
+ModernHR,User457 deleted record 21861 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User125 accepted terms of service v1.7.6,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,User795 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,Access log: 65.67.219.138 DELETE /v1/login/4515 429 bytes=6611,HTTP Status,T047,False,synthetic,synthetic_generated
+BillingSystem,User785 deleted record 69327 from table audit,User Action,T009,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 100% in search-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ThirdPartyAPI,Subscription renewal 11888 failed during approve,Workflow Error,T187,False,synthetic,synthetic_generated
+AnalyticsEngine,Subscription renewal 4072 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+BillingSystem,Connection pool exhausted: 170/170 connections in use for orders-db,Resource Usage,T117,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 86634 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job nightly-etl failed at stage notify,Workflow Error,T175,False,synthetic,synthetic_generated
+ModernHR,User96 granted role viewer to user User227,User Action,T011,False,synthetic,synthetic_generated
+BillingSystem,User271 searched for 'laptop' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User262,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,"nginx: 8.189.158.227 ""POST /v2/items/7038"" 401 172 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Lorem ipsum 88510075,Unknown,T244,False,synthetic,synthetic_generated
+ModernHR,Webhook workflow 865162a6 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+AnalyticsEngine,"Unsigned binary python3 executed on node-099, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernCRM,Customer 74048 placed order 6092 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Malware signature 419bf74e found in uploaded file export.xlsx,Security Alert,T093,False,synthetic,synthetic_generated
+ModernCRM,Access log: 2.67.45.105 GET /v1/orders/8244 302 bytes=5670,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernHR,Cron job nightly-etl scheduled for 12:39,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,Request to /v1/health/4843 completed with RCODE 429 len: 994 time: 0.7838,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,User71 granted role viewer to user User13,User Action,T011,False,synthetic,synthetic_generated
+BillingSystem,Request to /api/orders/7530 completed with RCODE 200 len: 2135 time: 0.9294,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,kjsdhf 91653dbc,Unknown,T242,False,synthetic,synthetic_generated
+AnalyticsEngine,Log rotation completed for web-19,System Notification,T071,False,synthetic,synthetic_generated
+ModernCRM,Subscription renewal 37861 failed during transform,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,System reboot initiated by user User980,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,Failed SSH login for root from 116.221.61.102,Security Alert,T098,False,synthetic,synthetic_generated
+ThirdPartyAPI,Support for log4j 6.16.4 ends on 2027-09-13,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ModernCRM,Probe /healthz on web-17 -> HTTP 204,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed SSH login for root from 184.245.127.122,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,User User821 accepted terms of service v3.8.0,User Action,T024,False,synthetic,synthetic_generated
+AnalyticsEngine,SQL injection pattern detected in request parameter 'orders_dlq',Security Alert,T088,False,synthetic,synthetic_generated
+ThirdPartyAPI,Request to /v1/orders/5917 completed with RCODE 504 len: 5285 time: 0.1320,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Swap usage high: 100% on db-02,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Available memory dropped to 122MB on node-041,Resource Usage,T127,False,synthetic,synthetic_generated
+AnalyticsEngine,Garbage collection overhead 84% in api-gateway,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernCRM,Redirect 204 from /v2/health/2357 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,"nginx: 110.246.119.60 ""DELETE /v1/users/3054"" 429 7180 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+BillingSystem,Cron job sync-crm scheduled for 06:16,System Notification,T078,False,synthetic,synthetic_generated
+ModernCRM,java.lang.NullPointerException at com.auth-service.handler.process(Handler.java:29),System Error,T142,False,synthetic,synthetic_generated
+ThirdPartyAPI,Redirect 200 from /v2/items/6859 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,Failed to bind to port 3306: address already in use,System Error,T158,False,synthetic,synthetic_generated
+ModernHR,File export.xlsx uploaded successfully by user User20,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Leave request 13930 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernHR,Redirect 504 from /api/orders/4088 to /home,HTTP Status,T040,False,synthetic,synthetic_generated
+BillingSystem,User User29 accepted terms of service v6.3.5,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Probe /healthz on db-02 -> HTTP 500,HTTP Status,T048,False,synthetic,synthetic_generated
+ThirdPartyAPI,Failed SSH login for root from 231.22.76.216,Security Alert,T098,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 98% on web-17,Resource Usage,T118,False,synthetic,synthetic_generated
+ThirdPartyAPI,User738 granted role billing to user User501,User Action,T011,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 28165 failed: item 7448 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ModernCRM,Available memory dropped to 83MB on node-034,Resource Usage,T127,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 408 from /api/users/1585 to /home,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,File data_6412.csv uploaded successfully by user User528,System Notification,T062,False,synthetic,synthetic_generated
+ModernCRM,Connection pool exhausted: 109/109 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.order-service.handler.process(data_349.csv:71),System Error,T142,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 22519 failed: item 6607 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,Segmentation fault (core dumped) in process worker pid 32645,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,Access log: 206.132.245.66 PUT /v1/health/6179 408 bytes=8023,HTTP Status,T047,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 9b465e04 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+BillingSystem,User408 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Load average 20.20 on db-04,Resource Usage,T126,False,synthetic,synthetic_generated
+LegacyCRM,Driver devicemapper is obsolete and unsupported on newer kernels,Deprecation Warning,T220,False,synthetic,synthetic_generated
+ThirdPartyAPI,Customer 13739 placed order 3946 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 128.189.52.61 POST /v2/users/3756 301 bytes=4191,HTTP Status,T047,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on db-02,System Error,T145,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow b6bf1f51 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernHR,"nginx: 80.88.117.201 ""POST /v1/health/5707"" 403 1699 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Malware signature ca1731d0 found in uploaded file report_927.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+ModernHR,User User45 accepted terms of service v7.11.3,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,User User280 accepted terms of service v8.16.2,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,User638 deleted record 71008 from table orders,User Action,T009,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.report-service.handler.process(data_4922.csv:17),System Error,T142,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 96% on web-06,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Inventory reservation for order 35123 failed: item 6532 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+LegacyCRM,Driver aufs is obsolete and unsupported on newer kernels,Deprecation Warning,T220,False,synthetic,synthetic_generated
+ThirdPartyAPI,User250 granted role billing to user User584,User Action,T011,False,synthetic,synthetic_generated
+ModernCRM,Privilege escalation attempt by User215 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ModernHR,Malware signature 3cc56af3 found in uploaded file data_8309.csv,Security Alert,T093,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.search-service.handler.process(data_3904.csv:73),System Error,T142,False,synthetic,synthetic_generated
+ThirdPartyAPI,what is this 45957a60,Unknown,T239,False,synthetic,synthetic_generated
+ModernHR,"Unsigned binary worker executed on node-040, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernCRM,Redirect 401 from /v1/login/4526 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User392,System Notification,T061,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on node-061 -> HTTP 201,HTTP Status,T048,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 57747 failed during approve,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernCRM,User675 saved draft data_9915.csv,User Action,T027,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 30.67.18.98 POST /v1/users/5173 401 bytes=5885,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernHR,Load average 5.5 on web-05,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernHR,User851 granted role admin to user User286,User Action,T011,False,synthetic,synthetic_generated
+ThirdPartyAPI,SQL injection pattern detected in request parameter 'invoice',Security Alert,T088,False,synthetic,synthetic_generated
+ModernCRM,Swap usage high: 87% on node-061,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Driver ext3 is obsolete and unsupported on newer kernels,Deprecation Warning,T220,False,synthetic,synthetic_generated
+ThirdPartyAPI,User378 granted role billing to user User567,User Action,T011,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 5397ff39 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ThirdPartyAPI,User709 granted role editor to user User314,User Action,T011,False,synthetic,synthetic_generated
+ModernCRM,Kernel panic - not syncing: fatal exception on web-19,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 173.35.81.31 ""POST /v2/orders/3000"" 400 2416 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernHR,Swap usage high: 83% on db-03,Resource Usage,T118,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User626,System Notification,T061,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process nginx pid 17705,System Error,T144,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 40335 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,Load average 23.23 on db-01,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,Health check passed for inventory-service,System Notification,T074,False,synthetic,synthetic_generated
+ModernHR,kjsdhf b88ba445,Unknown,T242,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User752,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,Swap usage high: 95% on node-032,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Request to /api/items/1107 completed with RCODE 200 len: 4395 time: 0.2157,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.order-service.handler.process(Handler.java:138),System Error,T142,False,synthetic,synthetic_generated
+ModernHR,System reboot initiated by user User401,System Notification,T061,False,synthetic,synthetic_generated
+ModernCRM,User User248 accepted terms of service v3.9.6,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 4cb4a7f6 found in uploaded file report_337.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+ModernCRM,Access log: 110.59.241.206 DELETE /v2/login/9651 502 bytes=9539,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Available memory dropped to 71MB on web-09,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernCRM,Customer 40893 placed order 8171 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernCRM,User User192 accepted terms of service v2.16.5,User Action,T024,False,synthetic,synthetic_generated
+BillingSystem,User611 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernHR,Data pipeline job nightly-etl failed at stage approve,Workflow Error,T175,False,synthetic,synthetic_generated
+ThirdPartyAPI,Segmentation fault (core dumped) in process java pid 18351,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,Segmentation fault (core dumped) in process worker pid 65775,System Error,T144,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User13,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,User155 deleted record 31311 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,Access log: 109.35.66.123 POST /api/login/9803 504 bytes=9008,HTTP Status,T047,False,synthetic,synthetic_generated
+AnalyticsEngine,User282 deleted record 58654 from table orders,User Action,T009,False,synthetic,synthetic_generated
+ThirdPartyAPI,Request to /v2/login/3491 completed with RCODE 429 len: 2580 time: 0.9199,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernCRM,"nginx: 185.179.116.82 ""GET /v2/orders/1886"" 200 5720 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,User243 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+BillingSystem,Failed SSH login for root from 76.114.133.91,Security Alert,T098,False,synthetic,synthetic_generated
+AnalyticsEngine,Available memory dropped to 168MB on db-04,Resource Usage,T127,False,synthetic,synthetic_generated
+BillingSystem,User353 saved draft report_900.pdf,User Action,T027,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow ed4c8325 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+BillingSystem,Connection pool exhausted: 3/3 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+ThirdPartyAPI,"TLS certificate renewed for db-01, valid until 2027-12-25",System Notification,T066,False,synthetic,synthetic_generated
+ModernHR,Kernel panic - not syncing: fatal exception on web-03,System Error,T145,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 252.166.174.166 ""DELETE /v2/health/1736"" 200 1715 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Support for requests 9.17.6 ends on 2027-01-17,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (403) calling inventory-service at /v1/login/1766,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,kjsdhf 9610b3cd,Unknown,T242,False,synthetic,synthetic_generated
+LegacyCRM,Legacy XML export will be phased out in 9.17.1,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ModernHR,Audit: secret key accessed by User682 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernCRM,Legacy classic dashboard will be phased out in 9.17.5,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on node-081,System Error,T145,False,synthetic,synthetic_generated
+ModernCRM,Connection pool exhausted: 30/30 connections in use for postgres-primary,Resource Usage,T117,False,synthetic,synthetic_generated
+AnalyticsEngine,Request to /v2/orders/6093 completed with RCODE 429 len: 2811 time: 0.0518,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,"TLS certificate renewed for node-088, valid until 2027-03-16",System Notification,T066,False,synthetic,synthetic_generated
+BillingSystem,Redirect 502 from /api/orders/5098 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernCRM,User607 deleted record 74975 from table orders,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,Cron job cleanup scheduled for 09:47,System Notification,T078,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on db-03 -> HTTP 404,HTTP Status,T048,False,synthetic,synthetic_generated
+BillingSystem,System reboot initiated by user User789,System Notification,T061,False,synthetic,synthetic_generated
+ModernCRM,Lorem ipsum 0434d8b8,Unknown,T244,False,synthetic,synthetic_generated
+ModernCRM,Support for Spring 4.12.0 ends on 2027-07-02,Deprecation Warning,T221,False,synthetic,synthetic_generated
+AnalyticsEngine,kjsdhf 1bc47161,Unknown,T242,False,synthetic,synthetic_generated
+ModernCRM,Failed SSH login for root from 238.59.26.31,Security Alert,T098,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (302) calling notification-service at /v1/items/3561,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernCRM,Connection pool exhausted: 172/172 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+AnalyticsEngine,Privilege escalation attempt by User777 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ThirdPartyAPI,Gateway timeout (404) calling notification-service at /v1/orders/5772,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,Data export cleanup failed validation at stage transform,Workflow Error,T191,False,synthetic,synthetic_generated
+BillingSystem,Cron job nightly-etl scheduled for 01:21,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary python3 executed on node-008, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,Privilege escalation attempt by User240 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+BillingSystem,User742 deleted record 22632 from table audit,User Action,T009,False,synthetic,synthetic_generated
+AnalyticsEngine,"TLS certificate renewed for node-060, valid until 2027-01-12",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User856 accepted terms of service v3.17.9,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process nginx pid 73689,System Error,T144,False,synthetic,synthetic_generated
+AnalyticsEngine,Leave request 32508 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,Audit: secret key accessed by User978 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernCRM,Leave request 71485 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernHR,System reboot initiated by user User892,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,Load average 26.26 on db-03,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernCRM,Legacy FTP upload will be phased out in 5.13.0,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ModernCRM,Customer 86097 placed order 6789 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (404) calling notification-service at /v1/orders/751,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 64.38.183.83 ""POST /v1/health/8020"" 204 9560 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernHR,Subscription renewal 59632 failed during validate,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernCRM,Segmentation fault (core dumped) in process java pid 17567,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,Kernel panic - not syncing: fatal exception on node-105,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,Audit: secret key accessed by User494 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernHR,"Unsigned binary python3 executed on web-16, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,Request to /v1/login/6402 completed with RCODE 408 len: 1183 time: 0.3102,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernCRM,java.lang.NullPointerException at com.notification-service.handler.process(export.xlsx:188),System Error,T142,False,synthetic,synthetic_generated
+ModernHR,Customer 71329 placed order 2124 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Cron job sync-crm scheduled for 12:53,System Notification,T078,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on web-13,System Error,T145,False,synthetic,synthetic_generated
+ModernHR,Audit: secret key accessed by User925 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load average 198.198 on node-067,Resource Usage,T126,False,synthetic,synthetic_generated
+AnalyticsEngine,Subscription renewal 75289 failed during approve,Workflow Error,T187,False,synthetic,synthetic_generated
+ThirdPartyAPI,Malware signature 1a49de98 found in uploaded file data_202.csv,Security Alert,T093,False,synthetic,synthetic_generated
+AnalyticsEngine,Customer 34681 placed order 7994 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernHR,"TLS certificate renewed for node-031, valid until 2027-02-21",System Notification,T066,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 96239346 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 53.72.193.181 ""GET /v1/orders/8797"" 204 6093 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernHR,TLS handshake failed with report-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+BillingSystem,"TLS certificate renewed for web-06, valid until 2027-09-23",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 68.90.221.210 ""GET /v2/orders/3883"" 301 9732 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernHR,User724 deleted record 29043 from table orders,User Action,T009,False,synthetic,synthetic_generated
+BillingSystem,Malware signature f5b19be4 found in uploaded file report_319.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+ModernCRM,java.lang.NullPointerException at com.notification-service.handler.process(report_830.pdf:195),System Error,T142,False,synthetic,synthetic_generated
+ThirdPartyAPI,File export.xlsx uploaded successfully by user User224,System Notification,T062,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 80% in report-service,Resource Usage,T130,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 08d73827 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ThirdPartyAPI,User628 deleted record 95276 from table audit,User Action,T009,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job invoice-run failed at stage load,Workflow Error,T175,False,synthetic,synthetic_generated
+ModernCRM,System reboot initiated by user User274,System Notification,T061,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 744d2442 found in uploaded file report_508.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+ThirdPartyAPI,Redirect 500 from /v2/login/4415 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernCRM,Inventory reservation for order 38963 failed: item 8164 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 80% in payment-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernCRM,Cron job cleanup scheduled for 05:36,System Notification,T078,False,synthetic,synthetic_generated
+ModernHR,User187 deleted record 7590 from table customers,User Action,T009,False,synthetic,synthetic_generated
+AnalyticsEngine,what is this b8a35c0c,Unknown,T239,False,synthetic,synthetic_generated
+LegacyCRM,Data export invoice-run failed validation at stage notify,Workflow Error,T191,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on web-05 -> HTTP 204,HTTP Status,T048,False,synthetic,synthetic_generated
+BillingSystem,Redirect 502 from /v2/users/2739 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+AnalyticsEngine,"TLS certificate renewed for node-101, valid until 2027-02-20",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,what is this fc8ad016,Unknown,T239,False,synthetic,synthetic_generated
+ModernCRM,Customer 19320 placed order 842 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 90590 failed: item 9237 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User321,System Notification,T061,False,synthetic,synthetic_generated
+AnalyticsEngine,what is this 85a3a473,Unknown,T239,False,synthetic,synthetic_generated
+BillingSystem,Redirect 204 from /api/health/1284 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernCRM,Load average 76.76 on db-05,Resource Usage,T126,False,synthetic,synthetic_generated
+AnalyticsEngine,92709 2822,Unknown,T252,False,synthetic,synthetic_generated
+BillingSystem,Cron job invoice-run scheduled for 19:28,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary java executed on db-03, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 72MB on node-039,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 51.118.30.68 ""DELETE /v1/login/9781"" 401 6531 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load average 82.82 on db-01,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,Probe /healthz on node-051 -> HTTP 502,HTTP Status,T048,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 87% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 5MB on web-05,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernCRM,Cron job report-weekly scheduled for 20:14,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,Available memory dropped to 31MB on node-005,Resource Usage,T127,False,synthetic,synthetic_generated
+BillingSystem,Segmentation fault (core dumped) in process postgres pid 4136,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,User719 granted role viewer to user User570,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 82% on node-053,Resource Usage,T118,False,synthetic,synthetic_generated
+AnalyticsEngine,Inventory reservation for order 1963 failed: item 4710 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 35177 failed: item 3825 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,Access log: 243.199.210.45 DELETE /v2/orders/3305 503 bytes=8589,HTTP Status,T047,False,synthetic,synthetic_generated
+ThirdPartyAPI,User752 granted role viewer to user User631,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,Health check passed for auth-service,System Notification,T074,False,synthetic,synthetic_generated
+ModernHR,User339 granted role viewer to user User720,User Action,T011,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on web-10,System Error,T145,False,synthetic,synthetic_generated
+BillingSystem,Leave request 79479 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for node-115, valid until 2027-03-19",System Notification,T066,False,synthetic,synthetic_generated
+ModernCRM,Load average 121.121 on db-05,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.auth-service.handler.process(export.xlsx:168),System Error,T142,False,synthetic,synthetic_generated
+BillingSystem,Swap usage high: 86% on web-19,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Inode usage 80% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 95% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,User126 saved draft data_2224.csv,User Action,T027,False,synthetic,synthetic_generated
+ModernCRM,Load average 19.19 on db-05,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernHR,Redirect 504 from /api/health/4897 to /home,HTTP Status,T040,False,synthetic,synthetic_generated
+ThirdPartyAPI,User587 saved draft report_479.pdf,User Action,T027,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary java executed on db-05, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ThirdPartyAPI,User255 searched for 'laptop' in catalog,User Action,T013,False,synthetic,synthetic_generated
+AnalyticsEngine,Available memory dropped to 200MB on web-06,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,blah blah 166,Unknown,T246,False,synthetic,synthetic_generated
+BillingSystem,User User242 accepted terms of service v7.2.5,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,Customer 18781 placed order 6467 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ThirdPartyAPI,Failed SSH login for root from 150.11.120.132,Security Alert,T098,False,synthetic,synthetic_generated
+ThirdPartyAPI,User783 searched for 'queue_a' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,User User515 accepted terms of service v9.13.2,User Action,T024,False,synthetic,synthetic_generated
+ThirdPartyAPI,Cron job cleanup scheduled for 02:06,System Notification,T078,False,synthetic,synthetic_generated
+ModernCRM,Load average 76.76 on db-02,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,Redirect 502 from /v1/items/475 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,"TLS certificate renewed for db-01, valid until 2027-02-03",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,Connection pool exhausted: 194/194 connections in use for orders-db,Resource Usage,T117,False,synthetic,synthetic_generated
+BillingSystem,Load average 185.185 on node-104,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,User521 saved draft report_125.pdf,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Available memory dropped to 55MB on db-05,Resource Usage,T127,False,synthetic,synthetic_generated
+BillingSystem,"nginx: 221.182.157.162 ""DELETE /api/items/2282"" 502 3485 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernCRM,Access log: 138.3.180.214 PUT /api/login/1524 401 bytes=5703,HTTP Status,T047,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job cleanup failed at stage approve,Workflow Error,T175,False,synthetic,synthetic_generated
+BillingSystem,"nginx: 147.69.244.220 ""GET /api/health/972"" 302 2178 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Gateway timeout (204) calling search-service at /api/items/796,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernCRM,Access log: 72.102.57.193 POST /api/items/6934 403 bytes=8959,HTTP Status,T047,False,synthetic,synthetic_generated
+LegacyCRM,Support for OpenSSL 8.18.3 ends on 2027-09-22,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ThirdPartyAPI,Legacy XML export will be phased out in 6.7.4,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ModernCRM,User77 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed SSH login for root from 60.68.166.20,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,"TLS certificate renewed for db-04, valid until 2027-03-23",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,Failed SSH login for root from 79.109.228.97,Security Alert,T098,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for node-115, valid until 2027-06-17",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,Webhook workflow 2449ea0f exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+BillingSystem,User657 saved draft report_607.pdf,User Action,T027,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 121.238.154.112 GET /api/login/3634 400 bytes=1411,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Inode usage 91% on volume vol-0dd8,Resource Usage,T123,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary nginx executed on node-075, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+LegacyCRM,Python 2 style print statements are deprecated,Deprecation Warning,T218,False,synthetic,synthetic_generated
+ModernHR,Kernel panic - not syncing: fatal exception on node-048,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,Connection pool exhausted: 109/109 connections in use for orders-db,Resource Usage,T117,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 27230 failed: item 9761 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,Audit: secret key accessed by User785 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+BillingSystem,Customer 66771 placed order 4565 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,"Unsigned binary postgres executed on web-08, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,Customer 77983 placed order 2631 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,Request to /api/orders/2249 completed with RCODE 500 len: 285 time: 0.1638,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernCRM,Cron job sync-crm scheduled for 21:31,System Notification,T078,False,synthetic,synthetic_generated
+ModernCRM,Deadlock detected while updating table sessions,System Error,T159,False,synthetic,synthetic_generated
+BillingSystem,User807 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 201.180.244.42 GET /api/items/6563 502 bytes=5644,HTTP Status,T047,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 5c3dbae4 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernHR,blah blah 152,Unknown,T246,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 174.205.43.239 ""POST /v1/users/9043"" 204 5522 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Request to /v1/login/2605 completed with RCODE 503 len: 4589 time: 0.0933,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,User462 searched for 'queue_a' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load average 176.176 on node-047,Resource Usage,T126,False,synthetic,synthetic_generated
+ThirdPartyAPI,User436 searched for 'laptop' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,"TLS certificate renewed for node-095, valid until 2027-01-10",System Notification,T066,False,synthetic,synthetic_generated
+ModernHR,Inode usage 92% on volume vol-6b2d,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,Data pipeline job cleanup failed at stage transform,Workflow Error,T175,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User653,System Notification,T061,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process worker pid 51870,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for db-02, valid until 2027-11-15",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,Load average 53.53 on db-03,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernCRM,Redirect 502 from /v1/items/9627 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on web-01 -> HTTP 401,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,System reboot initiated by user User11,System Notification,T061,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 5804550b found in uploaded file report_206.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+AnalyticsEngine,Connection pool exhausted: 124/124 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+AnalyticsEngine,User62 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,Segmentation fault (core dumped) in process postgres pid 31115,System Error,T144,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on db-04 -> HTTP 404,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Inventory reservation for order 11567 failed: item 9628 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.report-service.handler.process(Handler.java:94),System Error,T142,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (301) calling notification-service at /v2/orders/8306,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,Available memory dropped to 21MB on db-05,Resource Usage,T127,False,synthetic,synthetic_generated
+BillingSystem,Failed SSH login for root from 167.10.54.57,Security Alert,T098,False,synthetic,synthetic_generated
+BillingSystem,Cron job cleanup scheduled for 22:25,System Notification,T078,False,synthetic,synthetic_generated
+ThirdPartyAPI,Lorem ipsum 1a6ad169,Unknown,T244,False,synthetic,synthetic_generated
+AnalyticsEngine,Log rotation completed for node-024,System Notification,T071,False,synthetic,synthetic_generated
+ThirdPartyAPI,94545 8623,Unknown,T252,False,synthetic,synthetic_generated
+ModernCRM,"nginx: 117.244.125.84 ""GET /v1/orders/7512"" 429 5969 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,User872 saved draft report_729.pdf,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,User238 searched for 'invoice' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,Malware signature 998a05a8 found in uploaded file Handler.java,Security Alert,T093,False,synthetic,synthetic_generated
+AnalyticsEngine,Segmentation fault (core dumped) in process java pid 97829,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,File report_385.pdf uploaded successfully by user User918,System Notification,T062,False,synthetic,synthetic_generated
+AnalyticsEngine,blah blah 32,Unknown,T246,False,synthetic,synthetic_generated
+ThirdPartyAPI,User658 saved draft export.xlsx,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed SSH login for root from 132.140.165.21,Security Alert,T098,False,synthetic,synthetic_generated
+ThirdPartyAPI,File data_1693.csv uploaded successfully by user User73,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Log rotation completed for web-14,System Notification,T071,False,synthetic,synthetic_generated
+AnalyticsEngine,Load average 59.59 on web-13,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary python3 executed on web-12, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ThirdPartyAPI,blah blah 62,Unknown,T246,False,synthetic,synthetic_generated
+BillingSystem,Segmentation fault (core dumped) in process python3 pid 97133,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,User847 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,Request to /v1/users/1121 completed with RCODE 404 len: 9328 time: 0.0085,HTTP Status,T036,False,synthetic,synthetic_generated
+BillingSystem,Customer 62385 placed order 1333 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernHR,TLS handshake failed with search-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+ModernHR,User30 deleted record 51968 from table customers,User Action,T009,False,synthetic,synthetic_generated
+AnalyticsEngine,Kernel panic - not syncing: fatal exception on web-09,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,Load average 12.12 on db-03,Resource Usage,T126,False,synthetic,synthetic_generated
+ModernCRM,Log rotation completed for db-03,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,User User695 accepted terms of service v8.14.4,User Action,T024,False,synthetic,synthetic_generated
+LegacyCRM,Warning: option cache_ttl has been superseded; update your config,Deprecation Warning,T211,False,synthetic,synthetic_generated
+ModernHR,User735 saved draft export.xlsx,User Action,T027,False,synthetic,synthetic_generated
+LegacyCRM,Data export report-weekly failed validation at stage approve,Workflow Error,T191,False,synthetic,synthetic_generated
+ModernHR,Customer 86841 placed order 1722 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernCRM,"Unsigned binary nginx executed on db-04, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+AnalyticsEngine,Failed SSH login for root from 41.240.216.96,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,Inode usage 97% on volume /dev/sdb1,Resource Usage,T123,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 84941 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+AnalyticsEngine,User336 deleted record 28742 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.payment-service.handler.process(report_646.pdf:39),System Error,T142,False,synthetic,synthetic_generated
+BillingSystem,what is this 6273f164,Unknown,T239,False,synthetic,synthetic_generated
+BillingSystem,kjsdhf 3183eab0,Unknown,T242,False,synthetic,synthetic_generated
+ThirdPartyAPI,Inventory reservation for order 52903 failed: item 2639 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ThirdPartyAPI,Log rotation completed for web-04,System Notification,T071,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (204) calling auth-service at /v1/orders/3276,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,File Handler.java uploaded successfully by user User979,System Notification,T062,False,synthetic,synthetic_generated
+LegacyCRM,Legacy classic dashboard will be phased out in 2.16.5,Deprecation Warning,T224,False,synthetic,synthetic_generated
+BillingSystem,Redirect 504 from /v1/login/1494 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ThirdPartyAPI,Log rotation completed for web-07,System Notification,T071,False,synthetic,synthetic_generated
+BillingSystem,Request to /v2/orders/5078 completed with RCODE 201 len: 8477 time: 0.9209,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Leave request 90674 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+LegacyCRM,Data export invoice-run failed validation at stage load,Workflow Error,T191,False,synthetic,synthetic_generated
+ThirdPartyAPI,Swap usage high: 86% on node-010,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Request to /v1/health/1351 completed with RCODE 429 len: 8891 time: 0.5377,HTTP Status,T036,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 88674 failed during transform,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,Redirect 408 from /api/login/8776 to /dashboard,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,User User630 accepted terms of service v6.7.9,User Action,T024,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 302 from /v2/orders/3735 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,Audit: secret key accessed by User649 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+AnalyticsEngine,Privilege escalation attempt by User991 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+BillingSystem,User971 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+AnalyticsEngine,Deadlock detected while updating table orders,System Error,T159,False,synthetic,synthetic_generated
+ModernHR,Customer 49629 placed order 8950 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+BillingSystem,User User872 accepted terms of service v2.9.1,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Access log: 92.40.200.28 GET /api/health/109 502 bytes=8971,HTTP Status,T047,False,synthetic,synthetic_generated
+BillingSystem,Legacy classic dashboard will be phased out in 2.5.9,Deprecation Warning,T224,False,synthetic,synthetic_generated
+AnalyticsEngine,Inode usage 85% on volume /dev/sdb1,Resource Usage,T123,False,synthetic,synthetic_generated
+LegacyCRM,Data export report-weekly failed validation at stage load,Workflow Error,T191,False,synthetic,synthetic_generated
+ModernCRM,Load average 191.191 on web-08,Resource Usage,T126,False,synthetic,synthetic_generated
+BillingSystem,Support for OpenSSL 8.13.7 ends on 2027-10-19,Deprecation Warning,T221,False,synthetic,synthetic_generated
+BillingSystem,Log rotation completed for node-090,System Notification,T071,False,synthetic,synthetic_generated
+AnalyticsEngine,Probe /healthz on node-047 -> HTTP 503,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,Redirect 400 from /v2/login/3057 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 503 from /v1/users/9750 to /dashboard,HTTP Status,T040,False,synthetic,synthetic_generated
+BillingSystem,Swap usage high: 86% on node-003,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 96% in api-gateway,Resource Usage,T130,False,synthetic,synthetic_generated
+ThirdPartyAPI,Data pipeline job sync-crm failed at stage notify,Workflow Error,T175,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 143.43.126.74 ""POST /api/login/7390"" 408 978 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Swap usage high: 84% on db-02,Resource Usage,T118,False,synthetic,synthetic_generated
+AnalyticsEngine,File export.xlsx uploaded successfully by user User779,System Notification,T062,False,synthetic,synthetic_generated
+AnalyticsEngine,Webhook workflow 69a2e466 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+AnalyticsEngine,Data export nightly-etl failed validation at stage validate,Workflow Error,T191,False,synthetic,synthetic_generated
+BillingSystem,"TLS certificate renewed for db-05, valid until 2027-08-25",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,Malware signature 7832b59c found in uploaded file Handler.java,Security Alert,T093,False,synthetic,synthetic_generated
+ThirdPartyAPI,User313 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ModernHR,SQL injection pattern detected in request parameter 'laptop',Security Alert,T088,False,synthetic,synthetic_generated
+ModernHR,User794 granted role billing to user User477,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,what is this 1c1d73b3,Unknown,T239,False,synthetic,synthetic_generated
+ModernCRM,SQL injection pattern detected in request parameter '' OR 1=1 --',Security Alert,T088,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 30041 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,Segmentation fault (core dumped) in process python3 pid 60515,System Error,T144,False,synthetic,synthetic_generated
+AnalyticsEngine,User218 granted role viewer to user User817,User Action,T011,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 218.124.96.159 PUT /v2/items/4502 403 bytes=3096,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Access log: 50.9.201.154 POST /v1/users/591 400 bytes=4019,HTTP Status,T047,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 91% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+AnalyticsEngine,Garbage collection overhead 93% in report-service,Resource Usage,T130,False,synthetic,synthetic_generated
+BillingSystem,File export.xlsx uploaded successfully by user User360,System Notification,T062,False,synthetic,synthetic_generated
+AnalyticsEngine,User727 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Deadlock detected while updating table audit,System Error,T159,False,synthetic,synthetic_generated
+ThirdPartyAPI,Subscription renewal 23342 failed during validate,Workflow Error,T187,False,synthetic,synthetic_generated
+AnalyticsEngine,Hello world from inventory-service,Unknown,T232,False,synthetic,synthetic_generated
+ThirdPartyAPI,Swap usage high: 90% on web-10,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernCRM,Probe /healthz on web-07 -> HTTP 201,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,System reboot initiated by user User344,System Notification,T061,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 92373 failed: item 6898 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+BillingSystem,"Unsigned binary worker executed on db-03, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.payment-service.handler.process(Handler.java:68),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,90710 6987,Unknown,T252,False,synthetic,synthetic_generated
+ThirdPartyAPI,File data_1996.csv uploaded successfully by user User89,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Leave request 34840 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 40707 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+LegacyCRM,Data export nightly-etl failed validation at stage load,Workflow Error,T191,False,synthetic,synthetic_generated
+AnalyticsEngine,Privilege escalation attempt by User697 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ModernHR,Cron job cleanup scheduled for 18:43,System Notification,T078,False,synthetic,synthetic_generated
+ModernCRM,Log rotation completed for node-065,System Notification,T071,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 52107 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernHR,"Unsigned binary java executed on node-083, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernCRM,Inventory reservation for order 84142 failed: item 6584 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for web-05, valid until 2027-09-21",System Notification,T066,False,synthetic,synthetic_generated
+ModernCRM,Log rotation completed for web-03,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,Kernel panic - not syncing: fatal exception on node-037,System Error,T145,False,synthetic,synthetic_generated
+ModernHR,Failed SSH login for root from 70.98.7.46,Security Alert,T098,False,synthetic,synthetic_generated
+ModernCRM,Support for log4j 8.8.4 ends on 2027-11-28,Deprecation Warning,T221,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 53685 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,Inode usage 82% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,Data export invoice-run failed validation at stage approve,Workflow Error,T191,False,synthetic,synthetic_generated
+ThirdPartyAPI,Malware signature 0f7c59ad found in uploaded file export.xlsx,Security Alert,T093,False,synthetic,synthetic_generated
+ModernHR,Leave request 2340 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+BillingSystem,Privilege escalation attempt by User380 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ThirdPartyAPI,File report_59.pdf uploaded successfully by user User974,System Notification,T062,False,synthetic,synthetic_generated
+BillingSystem,Connection pool exhausted: 130/130 connections in use for postgres-primary,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on web-20 -> HTTP 403,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,Log rotation completed for db-04,System Notification,T071,False,synthetic,synthetic_generated
+ModernCRM,Redirect 401 from /api/users/9284 to /home,HTTP Status,T040,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.auth-service.handler.process(Handler.java:6),System Error,T142,False,synthetic,synthetic_generated
+AnalyticsEngine,Customer 81694 placed order 6786 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernCRM,Redirect 302 from /v2/health/9373 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernCRM,Inode usage 84% on volume /dev/sdb1,Resource Usage,T123,False,synthetic,synthetic_generated
+BillingSystem,"nginx: 100.108.153.36 ""DELETE /v2/users/7974"" 429 8904 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ModernCRM,Hello world from search-service,Unknown,T232,False,synthetic,synthetic_generated
+LegacyCRM,Support for requests 6.0.1 ends on 2027-08-25,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on node-024 -> HTTP 204,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,Request to /v1/health/3560 completed with RCODE 201 len: 1746 time: 0.1400,HTTP Status,T036,False,synthetic,synthetic_generated
+ThirdPartyAPI,Available memory dropped to 11MB on node-054,Resource Usage,T127,False,synthetic,synthetic_generated
+BillingSystem,Audit: secret key accessed by User247 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ThirdPartyAPI,Lorem ipsum 6e4a6daa,Unknown,T244,False,synthetic,synthetic_generated
+AnalyticsEngine,User User434 accepted terms of service v2.9.3,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Webhook workflow 82ff51e0 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ThirdPartyAPI,Redirect 504 from /v1/orders/1426 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+LegacyCRM,Leave request 94083 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernCRM,Cron job report-weekly scheduled for 08:09,System Notification,T078,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 155MB on db-01,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,Audit: secret key accessed by User945 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernCRM,what is this b09dcd19,Unknown,T239,False,synthetic,synthetic_generated
+BillingSystem,Kernel panic - not syncing: fatal exception on web-04,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,Data export report-weekly failed validation at stage transform,Workflow Error,T191,False,synthetic,synthetic_generated
+ModernHR,Inode usage 82% on volume vol-94ba,Resource Usage,T123,False,synthetic,synthetic_generated
+AnalyticsEngine,Customer 84283 placed order 7706 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+ModernCRM,SQL injection pattern detected in request parameter 'queue_a',Security Alert,T088,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process postgres pid 38917,System Error,T144,False,synthetic,synthetic_generated
+AnalyticsEngine,Inode usage 81% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on db-04 -> HTTP 400,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,Hello world from report-service,Unknown,T232,False,synthetic,synthetic_generated
+AnalyticsEngine,kjsdhf 404c86f1,Unknown,T242,False,synthetic,synthetic_generated
+ModernHR,Lorem ipsum 3b36c46e,Unknown,T244,False,synthetic,synthetic_generated
+ModernCRM,Privilege escalation attempt by User860 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ThirdPartyAPI,Cron job sync-crm scheduled for 11:38,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,Lorem ipsum c2490241,Unknown,T244,False,synthetic,synthetic_generated
+ThirdPartyAPI,Data pipeline job invoice-run failed at stage approve,Workflow Error,T175,False,synthetic,synthetic_generated
+AnalyticsEngine,Audit: secret key accessed by User165 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for web-15, valid until 2027-09-25",System Notification,T066,False,synthetic,synthetic_generated
+BillingSystem,TLS handshake failed with order-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+ThirdPartyAPI,"TLS certificate renewed for node-087, valid until 2027-05-15",System Notification,T066,False,synthetic,synthetic_generated
+ThirdPartyAPI,Privilege escalation attempt by User836 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ThirdPartyAPI,User353 granted role billing to user User764,User Action,T011,False,synthetic,synthetic_generated
+BillingSystem,Cron job nightly-etl scheduled for 13:23,System Notification,T078,False,synthetic,synthetic_generated
+ModernCRM,User User94 accepted terms of service v4.14.5,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,"nginx: 30.90.91.217 ""DELETE /v1/users/4874"" 504 9769 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,User266 deleted record 99536 from table sessions,User Action,T009,False,synthetic,synthetic_generated
+ModernCRM,Health check passed for report-service,System Notification,T074,False,synthetic,synthetic_generated
+ThirdPartyAPI,Inode usage 97% on volume /data,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (502) calling api-gateway at /v1/items/3390,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,User725 granted role editor to user User446,User Action,T011,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 156MB on node-090,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernCRM,File Handler.java uploaded successfully by user User479,System Notification,T062,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for db-02, valid until 2027-05-08",System Notification,T066,False,synthetic,synthetic_generated
+LegacyCRM,Warning: option max_conn has been superseded; update your config,Deprecation Warning,T211,False,synthetic,synthetic_generated
+ThirdPartyAPI,"Unsigned binary postgres executed on db-05, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernCRM,Audit: secret key accessed by User772 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernHR,Garbage collection overhead 92% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,File data_8850.csv uploaded successfully by user User394,System Notification,T062,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 87074 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,User984 saved draft report_27.pdf,User Action,T027,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 212.1.230.241 DELETE /v1/health/6069 503 bytes=811,HTTP Status,T047,False,synthetic,synthetic_generated
+ThirdPartyAPI,89754 8797,Unknown,T252,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job sync-crm failed at stage validate,Workflow Error,T175,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow b6b2b13c exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+BillingSystem,TLS handshake failed with auth-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 99850 failed: item 4298 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ModernCRM,Request to /v2/login/8952 completed with RCODE 429 len: 2930 time: 0.7627,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Garbage collection overhead 90% in notification-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernCRM,User444 saved draft data_8239.csv,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,User704 searched for '' OR 1=1 --' in catalog,User Action,T013,False,synthetic,synthetic_generated
+BillingSystem,User794 saved draft export.xlsx,User Action,T027,False,synthetic,synthetic_generated
+ModernCRM,Privilege escalation attempt by User456 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (301) calling api-gateway at /v1/login/2174,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernHR,Cron job nightly-etl scheduled for 22:33,System Notification,T078,False,synthetic,synthetic_generated
+ThirdPartyAPI,Health check passed for notification-service,System Notification,T074,False,synthetic,synthetic_generated
+ModernHR,Failed SSH login for root from 87.110.116.120,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,User306 deleted record 99759 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,Malware signature 9e85e4d4 found in uploaded file data_1660.csv,Security Alert,T093,False,synthetic,synthetic_generated
+BillingSystem,Inode usage 84% on volume vol-cd59,Resource Usage,T123,False,synthetic,synthetic_generated
+ThirdPartyAPI,Kernel panic - not syncing: fatal exception on node-036,System Error,T145,False,synthetic,synthetic_generated
+ModernCRM,User685 granted role billing to user User345,User Action,T011,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 43/43 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.auth-service.handler.process(export.xlsx:49),System Error,T142,False,synthetic,synthetic_generated
+ThirdPartyAPI,Cron job sync-crm scheduled for 22:27,System Notification,T078,False,synthetic,synthetic_generated
+AnalyticsEngine,Kernel panic - not syncing: fatal exception on db-05,System Error,T145,False,synthetic,synthetic_generated
+ThirdPartyAPI,Failed SSH login for root from 149.103.164.236,Security Alert,T098,False,synthetic,synthetic_generated
+ModernHR,User507 granted role viewer to user User187,User Action,T011,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 10.225.201.137 GET /api/health/2136 504 bytes=9987,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Subscription renewal 20221 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 75.9.71.58 ""PUT /api/health/9268"" 500 8215 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,TLS handshake failed with api-gateway: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+ModernCRM,Leave request 90277 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+ModernHR,Hello world from order-service,Unknown,T232,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 49492 failed during validate,Workflow Error,T187,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 92394 failed: item 3794 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+BillingSystem,Swap usage high: 96% on node-025,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Cron job invoice-run scheduled for 22:13,System Notification,T078,False,synthetic,synthetic_generated
+ModernHR,User777 granted role editor to user User708,User Action,T011,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for db-05, valid until 2027-05-02",System Notification,T066,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 97% on node-047,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Segmentation fault (core dumped) in process postgres pid 67194,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,Request to /v1/users/7033 completed with RCODE 429 len: 1594 time: 0.7037,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 85% in auth-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernCRM,Segmentation fault (core dumped) in process java pid 95657,System Error,T144,False,synthetic,synthetic_generated
+ThirdPartyAPI,Segmentation fault (core dumped) in process worker pid 80791,System Error,T144,False,synthetic,synthetic_generated
+ModernHR,Subscription renewal 74618 failed during notify,Workflow Error,T187,False,synthetic,synthetic_generated
+BillingSystem,Log rotation completed for web-08,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,Access log: 66.49.2.182 GET /v1/items/1931 404 bytes=217,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 71d2e63f found in uploaded file report_249.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+BillingSystem,File data_2916.csv uploaded successfully by user User504,System Notification,T062,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on db-03 -> HTTP 429,HTTP Status,T048,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 1a2d4453 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernCRM,Failed to bind to port 1433: address already in use,System Error,T158,False,synthetic,synthetic_generated
+BillingSystem,Probe /healthz on db-04 -> HTTP 301,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,TLS handshake failed with payment-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 04573e35 exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernCRM,System reboot initiated by user User852,System Notification,T061,False,synthetic,synthetic_generated
+ModernCRM,File export.xlsx uploaded successfully by user User865,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on node-081 -> HTTP 408,HTTP Status,T048,False,synthetic,synthetic_generated
+ThirdPartyAPI,Available memory dropped to 178MB on node-046,Resource Usage,T127,False,synthetic,synthetic_generated
+AnalyticsEngine,Probe /healthz on node-090 -> HTTP 403,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,File Handler.java uploaded successfully by user User342,System Notification,T062,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.auth-service.handler.process(data_3813.csv:49),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,Probe /healthz on node-013 -> HTTP 204,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernCRM,Gateway timeout (404) calling search-service at /v1/login/7415,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernCRM,Gateway timeout (401) calling auth-service at /v1/items/3,HTTP Status,T043,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job report-weekly failed at stage notify,Workflow Error,T175,False,synthetic,synthetic_generated
+BillingSystem,TLS handshake failed with inventory-service: connection reset by peer,System Error,T151,False,synthetic,synthetic_generated
+ModernHR,Request to /v2/items/4694 completed with RCODE 429 len: 8309 time: 0.7671,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,"nginx: 244.3.125.35 ""POST /v2/items/8282"" 429 8209 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Legacy classic dashboard will be phased out in 1.3.0,Deprecation Warning,T224,False,synthetic,synthetic_generated
+AnalyticsEngine,Swap usage high: 81% on web-17,Resource Usage,T118,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 154/154 connections in use for postgres-primary,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 5e6ba460 found in uploaded file report_531.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+BillingSystem,Request to /api/login/6023 completed with RCODE 504 len: 5002 time: 0.1371,HTTP Status,T036,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 18773 failed during load,Workflow Error,T187,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job cleanup failed at stage validate,Workflow Error,T175,False,synthetic,synthetic_generated
+ThirdPartyAPI,Redirect 502 from /v1/health/9663 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.auth-service.handler.process(Handler.java:8),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,Swap usage high: 87% on web-11,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Inventory reservation for order 29704 failed: item 3911 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job report-weekly failed at stage load,Workflow Error,T175,False,synthetic,synthetic_generated
+AnalyticsEngine,Customer 52717 placed order 328 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+BillingSystem,System reboot initiated by user User694,System Notification,T061,False,synthetic,synthetic_generated
+AnalyticsEngine,Customer 4280 placed order 9298 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+AnalyticsEngine,Segmentation fault (core dumped) in process java pid 45146,System Error,T144,False,synthetic,synthetic_generated
+AnalyticsEngine,Load average 168.168 on web-17,Resource Usage,T126,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (201) calling inventory-service at /api/login/5819,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,Access log: 142.239.46.122 PUT /v2/users/9400 302 bytes=3094,HTTP Status,T047,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 95% in notification-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 85% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+BillingSystem,"nginx: 176.126.107.182 ""DELETE /v2/users/1355"" 408 605 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+ThirdPartyAPI,Legacy classic dashboard will be phased out in 3.2.2,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ModernHR,10596 2618,Unknown,T252,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User626 accepted terms of service v5.14.3,User Action,T024,False,synthetic,synthetic_generated
+AnalyticsEngine,Connection pool exhausted: 30/30 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+ModernHR,Webhook workflow 7e1193ab exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 6f2ba37e exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 85% in api-gateway,Resource Usage,T130,False,synthetic,synthetic_generated
+LegacyCRM,Legacy XML export will be phased out in 5.12.2,Deprecation Warning,T224,False,synthetic,synthetic_generated
+ThirdPartyAPI,Redirect 500 from /v2/items/6127 to /home,HTTP Status,T040,False,synthetic,synthetic_generated
+ThirdPartyAPI,Warning: option ssl_verify has been superseded; update your config,Deprecation Warning,T211,False,synthetic,synthetic_generated
+AnalyticsEngine,Probe /healthz on db-03 -> HTTP 201,HTTP Status,T048,False,synthetic,synthetic_generated
+AnalyticsEngine,User User425 accepted terms of service v1.12.8,User Action,T024,False,synthetic,synthetic_generated
+ModernHR,User906 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (403) calling report-service at /v1/items/4685,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,Inventory reservation for order 67962 failed: item 6463 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,User844 saved draft report_76.pdf,User Action,T027,False,synthetic,synthetic_generated
+BillingSystem,java.lang.NullPointerException at com.search-service.handler.process(data_9501.csv:143),System Error,T142,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 401 from /v2/users/808 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+BillingSystem,Request to /v1/health/5760 completed with RCODE 401 len: 5252 time: 0.7911,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Probe /healthz on db-03 -> HTTP 408,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernHR,"Unsigned binary worker executed on web-16, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+AnalyticsEngine,Kernel panic - not syncing: fatal exception on node-021,System Error,T145,False,synthetic,synthetic_generated
+ModernHR,Connection pool exhausted: 15/15 connections in use for redis-cache,Resource Usage,T117,False,synthetic,synthetic_generated
+ThirdPartyAPI,Gateway timeout (403) calling payment-service at /api/health/9872,HTTP Status,T043,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 57.131.192.133 ""POST /v2/login/6409"" 403 9743 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+BillingSystem,Audit: secret key accessed by User217 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernHR,"nginx: 131.29.147.30 ""PUT /v1/login/8881"" 503 781 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Audit: secret key accessed by User226 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+AnalyticsEngine,Cron job report-weekly scheduled for 06:52,System Notification,T078,False,synthetic,synthetic_generated
+BillingSystem,Log rotation completed for node-118,System Notification,T071,False,synthetic,synthetic_generated
+BillingSystem,User846 granted role viewer to user User331,User Action,T011,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process python3 pid 16832,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,User627 saved draft export.xlsx,User Action,T027,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 82% in payment-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ThirdPartyAPI,User User549 accepted terms of service v1.20.8,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Health check passed for api-gateway,System Notification,T074,False,synthetic,synthetic_generated
+AnalyticsEngine,Privilege escalation attempt by User38 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ThirdPartyAPI,java.lang.NullPointerException at com.api-gateway.handler.process(data_9962.csv:80),System Error,T142,False,synthetic,synthetic_generated
+ModernCRM,Redirect 504 from /v1/orders/8227 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,User684 deleted record 70616 from table customers,User Action,T009,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 504 from /v2/orders/5536 to /dashboard,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernCRM,User720 searched for 'queue_a' in catalog,User Action,T013,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (403) calling search-service at /api/health/7325,HTTP Status,T043,False,synthetic,synthetic_generated
+ThirdPartyAPI,Support for Spring 1.9.5 ends on 2027-01-14,Deprecation Warning,T221,False,synthetic,synthetic_generated
+BillingSystem,15213 7220,Unknown,T252,False,synthetic,synthetic_generated
+BillingSystem,Gateway timeout (408) calling inventory-service at /api/orders/6438,HTTP Status,T043,False,synthetic,synthetic_generated
+ThirdPartyAPI,Probe /healthz on web-16 -> HTTP 401,HTTP Status,T048,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User100,System Notification,T061,False,synthetic,synthetic_generated
+AnalyticsEngine,Connection pool exhausted: 128/128 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+BillingSystem,User User141 accepted terms of service v1.9.7,User Action,T024,False,synthetic,synthetic_generated
+LegacyCRM,Data pipeline job sync-crm failed at stage transform,Workflow Error,T175,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 94% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+BillingSystem,User531 saved draft report_312.pdf,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,Probe /healthz on db-01 -> HTTP 301,HTTP Status,T048,False,synthetic,synthetic_generated
+ModernHR,File Handler.java uploaded successfully by user User788,System Notification,T062,False,synthetic,synthetic_generated
+ModernCRM,"TLS certificate renewed for db-04, valid until 2027-08-26",System Notification,T066,False,synthetic,synthetic_generated
+ModernCRM,Log rotation completed for node-039,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,kjsdhf 005fb765,Unknown,T242,False,synthetic,synthetic_generated
+ThirdPartyAPI,Request to /v2/orders/4066 completed with RCODE 404 len: 9946 time: 0.6000,HTTP Status,T036,False,synthetic,synthetic_generated
+BillingSystem,User530 granted role editor to user User88,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,User177 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+ThirdPartyAPI,Log rotation completed for db-02,System Notification,T071,False,synthetic,synthetic_generated
+ModernCRM,Malware signature 84681060 found in uploaded file report_602.pdf,Security Alert,T093,False,synthetic,synthetic_generated
+ModernCRM,Privilege escalation attempt by User227 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+AnalyticsEngine,Legacy XML export will be phased out in 6.3.1,Deprecation Warning,T224,False,synthetic,synthetic_generated
+LegacyCRM,Webhook workflow 6001e75d exceeded max retries,Workflow Error,T193,False,synthetic,synthetic_generated
+ModernCRM,Request to /v2/health/1848 completed with RCODE 301 len: 8285 time: 0.6381,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,kjsdhf a0fc1ea8,Unknown,T242,False,synthetic,synthetic_generated
+AnalyticsEngine,User531 saved draft data_6341.csv,User Action,T027,False,synthetic,synthetic_generated
+ModernCRM,User331 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+BillingSystem,12118 2681,Unknown,T252,False,synthetic,synthetic_generated
+BillingSystem,Inode usage 96% on volume vol-93ef,Resource Usage,T123,False,synthetic,synthetic_generated
+ModernHR,java.lang.NullPointerException at com.notification-service.handler.process(report_868.pdf:115),System Error,T142,False,synthetic,synthetic_generated
+AnalyticsEngine,Cron job invoice-run scheduled for 00:18,System Notification,T078,False,synthetic,synthetic_generated
+AnalyticsEngine,File export.xlsx uploaded successfully by user User733,System Notification,T062,False,synthetic,synthetic_generated
+BillingSystem,blah blah 117,Unknown,T246,False,synthetic,synthetic_generated
+ThirdPartyAPI,Segmentation fault (core dumped) in process postgres pid 89356,System Error,T144,False,synthetic,synthetic_generated
+BillingSystem,Swap usage high: 100% on node-006,Resource Usage,T118,False,synthetic,synthetic_generated
+BillingSystem,Kernel panic - not syncing: fatal exception on db-03,System Error,T145,False,synthetic,synthetic_generated
+BillingSystem,User915 deleted record 71798 from table orders,User Action,T009,False,synthetic,synthetic_generated
+ModernCRM,User62 searched for 'orders_dlq' in catalog,User Action,T013,False,synthetic,synthetic_generated
+ThirdPartyAPI,User927 deleted record 77556 from table orders,User Action,T009,False,synthetic,synthetic_generated
+ThirdPartyAPI,"nginx: 153.164.235.22 ""GET /api/login/2726"" 429 825 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+AnalyticsEngine,Log rotation completed for db-01,System Notification,T071,False,synthetic,synthetic_generated
+BillingSystem,Lorem ipsum e55b5c65,Unknown,T244,False,synthetic,synthetic_generated
+AnalyticsEngine,Log rotation completed for node-019,System Notification,T071,False,synthetic,synthetic_generated
+ModernHR,Health check passed for search-service,System Notification,T074,False,synthetic,synthetic_generated
+ModernHR,"nginx: 140.56.254.109 ""GET /v1/users/4878"" 503 628 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
+BillingSystem,User257 saved draft Handler.java,User Action,T027,False,synthetic,synthetic_generated
+AnalyticsEngine,blah blah 25,Unknown,T246,False,synthetic,synthetic_generated
+LegacyCRM,Data export sync-crm failed validation at stage validate,Workflow Error,T191,False,synthetic,synthetic_generated
+BillingSystem,Warning: option legacy_mode has been superseded; update your config,Deprecation Warning,T211,False,synthetic,synthetic_generated
+AnalyticsEngine,Connection pool exhausted: 34/34 connections in use for mysql-main,Resource Usage,T117,False,synthetic,synthetic_generated
+ThirdPartyAPI,System reboot initiated by user User101,System Notification,T061,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 19045 failed: item 8301 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+AnalyticsEngine,Data pipeline job cleanup failed at stage load,Workflow Error,T175,False,synthetic,synthetic_generated
+BillingSystem,Support for OpenSSL 4.12.8 ends on 2027-12-11,Deprecation Warning,T221,False,synthetic,synthetic_generated
+LegacyCRM,Inventory reservation for order 77380 failed: item 8152 out of stock,Workflow Error,T194,False,synthetic,synthetic_generated
+ModernHR,Redirect 503 from /api/login/6513 to /v2/items,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 123MB on web-07,Resource Usage,T127,False,synthetic,synthetic_generated
+ThirdPartyAPI,Available memory dropped to 52MB on db-04,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernHR,File data_4544.csv uploaded successfully by user User392,System Notification,T062,False,synthetic,synthetic_generated
+BillingSystem,Lorem ipsum 7e3f1d45,Unknown,T244,False,synthetic,synthetic_generated
+LegacyCRM,Subscription renewal 7817 failed during transform,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,Inode usage 92% on volume /dev/sdb1,Resource Usage,T123,False,synthetic,synthetic_generated
+BillingSystem,what is this 827b8c89,Unknown,T239,False,synthetic,synthetic_generated
+ThirdPartyAPI,Access log: 250.41.23.71 DELETE /v2/health/6643 408 bytes=3381,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (404) calling report-service at /v2/users/1292,HTTP Status,T043,False,synthetic,synthetic_generated
+ModernCRM,Health check passed for order-service,System Notification,T074,False,synthetic,synthetic_generated
+ModernCRM,User User778 accepted terms of service v8.14.9,User Action,T024,False,synthetic,synthetic_generated
+ModernCRM,Request to /v1/items/2140 completed with RCODE 408 len: 8051 time: 0.7883,HTTP Status,T036,False,synthetic,synthetic_generated
+AnalyticsEngine,Subscription renewal 26168 failed during notify,Workflow Error,T187,False,synthetic,synthetic_generated
+ModernHR,User225 deleted record 36774 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,Request to /api/orders/5630 completed with RCODE 503 len: 2075 time: 0.9882,HTTP Status,T036,False,synthetic,synthetic_generated
+ModernHR,Available memory dropped to 6MB on web-10,Resource Usage,T127,False,synthetic,synthetic_generated
+ModernHR,Load average 197.197 on node-016,Resource Usage,T126,False,synthetic,synthetic_generated
+AnalyticsEngine,java.lang.NullPointerException at com.auth-service.handler.process(export.xlsx:11),System Error,T142,False,synthetic,synthetic_generated
+ModernHR,User418 deleted record 44369 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ModernCRM,Customer 80964 placed order 3726 via mobile app,User Action,T018,False,synthetic,synthetic_generated
+BillingSystem,Log rotation completed for web-01,System Notification,T071,False,synthetic,synthetic_generated
+ModernCRM,File report_258.pdf uploaded successfully by user User35,System Notification,T062,False,synthetic,synthetic_generated
+BillingSystem,Privilege escalation attempt by User828 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ModernCRM,Access log: 10.186.99.239 DELETE /v1/items/4694 500 bytes=9888,HTTP Status,T047,False,synthetic,synthetic_generated
+AnalyticsEngine,Gateway timeout (504) calling inventory-service at /v2/health/5618,HTTP Status,T043,False,synthetic,synthetic_generated
+BillingSystem,Request to /v2/orders/4943 completed with RCODE 301 len: 8582 time: 0.6069,HTTP Status,T036,False,synthetic,synthetic_generated
+BillingSystem,Leave request 51002 could not be routed to an approver,Workflow Error,T182,False,synthetic,synthetic_generated
+LegacyCRM,Support for log4j 7.1.7 ends on 2027-12-19,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ThirdPartyAPI,"Unsigned binary python3 executed on db-03, quarantined",Security Alert,T108,False,synthetic,synthetic_generated
+ModernHR,Redirect 429 from /api/users/7238 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+ModernHR,User64 deleted record 28110 from table audit,User Action,T009,False,synthetic,synthetic_generated
+ModernHR,System reboot initiated by user User950,System Notification,T061,False,synthetic,synthetic_generated
+BillingSystem,Support for log4j 1.13.1 ends on 2027-06-21,Deprecation Warning,T221,False,synthetic,synthetic_generated
+ModernHR,User984 granted role viewer to user User651,User Action,T011,False,synthetic,synthetic_generated
+AnalyticsEngine,Privilege escalation attempt by User641 blocked,Security Alert,T090,False,synthetic,synthetic_generated
+ModernHR,Audit: secret key accessed by User109 outside change window,Security Alert,T111,False,synthetic,synthetic_generated
+ModernCRM,Deadlock detected while updating table customers,System Error,T159,False,synthetic,synthetic_generated
+ModernCRM,File report_264.pdf uploaded successfully by user User800,System Notification,T062,False,synthetic,synthetic_generated
+ModernHR,Segmentation fault (core dumped) in process java pid 11683,System Error,T144,False,synthetic,synthetic_generated
+ModernCRM,Garbage collection overhead 100% in order-service,Resource Usage,T130,False,synthetic,synthetic_generated
+AnalyticsEngine,Redirect 302 from /v2/health/4316 to /login,HTTP Status,T040,False,synthetic,synthetic_generated
+BillingSystem,Garbage collection overhead 99% in auth-service,Resource Usage,T130,False,synthetic,synthetic_generated
+ModernHR,Gateway timeout (502) calling auth-service at /v1/orders/415,HTTP Status,T043,False,synthetic,synthetic_generated
+AnalyticsEngine,Access log: 4.189.181.18 GET /v1/login/9161 504 bytes=9650,HTTP Status,T047,False,synthetic,synthetic_generated
+ModernCRM,Data pipeline job sync-crm failed at stage load,Workflow Error,T175,False,synthetic,synthetic_generated
+AnalyticsEngine,"nginx: 161.107.97.116 ""GET /v1/orders/6601"" 404 4658 ""-"" ""curl/7.88""",HTTP Status,T035,False,synthetic,synthetic_generated
