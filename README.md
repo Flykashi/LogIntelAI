@@ -4,9 +4,6 @@ FastAPI backend that classifies raw logs with a hybrid pipeline (**regex → Sen
 retrieves troubleshooting knowledge with hybrid RAG (ChromaDB + BM25), and runs a 3-agent LangGraph investigation that produces cited,
 evidence-checked reports. It analyses uploaded logs; it is **not** an infrastructure-monitoring system. There is no frontend: use Swagger at `http://localhost:8000/docs`.
 
-Developed with AI assistance (Claude). Architecture inspired by the educational project *codebasics/project-nlp-log-classification*
-(no code or data copied; see `THIRD_PARTY_NOTICES.md`).
-
 ## Status you should know before running anything
 | Item | Status |
 |---|---|
